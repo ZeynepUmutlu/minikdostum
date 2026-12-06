@@ -1,0 +1,418 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="utf-8">
+    <title>MinikDostum - Sepetim</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <link href="img/favicon.ico" rel="icon">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&family=Roboto:wght@700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <style>
+        .skip-link {
+            position: absolute;
+            left: -9999px;
+            top: 0;
+            background: #7ab730;
+            color: #ffffff;
+            padding: 8px 14px;
+            z-index: 10000;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+            .skip-link:focus {
+                left: 12px;
+                top: 12px;
+            }
+
+        .footer-sosyal-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: #495057;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+            .footer-sosyal-link:hover {
+                color: #7ab730;
+            }
+
+            .footer-sosyal-link i {
+                width: 34px;
+                height: 34px;
+                border: 1px solid #7ab730;
+                background: #ffffff;
+                color: #7ab730;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 1rem;
+                transition: all 0.2s ease;
+            }
+
+            .footer-sosyal-link:hover i {
+                background: #7ab730;
+                color: #ffffff;
+            }
+    </style>
+</head>
+
+<body class="bg-light">
+    <a href="#main-content" class="skip-link">Ana içeriğe geç</a>
+
+    <!-- Topbar Start -->
+    <div class="container-fluid border-bottom d-none d-lg-block bg-white">
+        <div class="row gx-0">
+            <div class="col-lg-4 text-center py-2">
+                <div class="d-inline-flex align-items-center">
+                    <i class="bi bi-geo-alt fs-1 text-primary me-3"></i>
+                    <div class="text-start">
+                        <h6 class="text-uppercase mb-1">Adresimiz</h6>
+                        <span>Yenişehir Mah. Demokrasi Cad. No: 42, İzmit / Kocaeli</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 text-center border-start border-end py-2">
+                <div class="d-inline-flex align-items-center">
+                    <i class="bi bi-envelope-open fs-1 text-primary me-3"></i>
+                    <div class="text-start">
+                        <h6 class="text-uppercase mb-1">E-Posta</h6>
+                        <span>info@minikdostum.com</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 text-center py-2">
+                <div class="d-inline-flex align-items-center">
+                    <i class="bi bi-phone-vibrate fs-1 text-primary me-3"></i>
+                    <div class="text-start">
+                        <h6 class="text-uppercase mb-1">İletişim</h6>
+                        <span>+90 (262) 000 00 00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light shadow-sm py-3 py-lg-0 px-3 px-lg-0 mb-5">
+        <a href="index.html" class="navbar-brand ms-lg-5">
+            <h1 class="m-0 text-uppercase text-dark"><i class="bi bi-shop fs-1 text-primary me-3"></i>MinikDostum</h1>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Menüyü Aç/Kapat">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto py-0 align-items-lg-center">
+                <a href="index.html" class="nav-item nav-link">Ana Sayfa</a>
+
+                <div class="nav-item dropdown">
+                    <a href="about.html" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Hakkımızda</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="about.html" class="dropdown-item">Hakkımızda Sayfası</a>
+                        <a href="about.html#misyon-vizyon" class="dropdown-item">Misyon-Vizyon</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="product.html" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Ürünlerimiz</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="product.html" class="dropdown-item">Tüm Ürünler (Seçim Yapın)</a>
+                        <a href="product.html?kategori=mama" class="dropdown-item">Mamalarımız</a>
+                        <a href="product.html?kategori=balik" class="dropdown-item">Balıklarımız İçin</a>
+                        <a href="product.html?kategori=ekipman" class="dropdown-item">Ekipman &amp; Bakım</a>
+                        <a href="index.html#askida-mama" class="dropdown-item">Askıda Mama</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="service.html" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Birimlerimiz</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="detail.html?id=konaklama-destegi" class="dropdown-item">Konaklama Desteği</a>
+                        <a href="detail.html?id=beslenme-danismanligi" class="dropdown-item">Beslenme Danışmanlığı</a>
+                        <a href="detail.html?id=pet-kuafor-bakim" class="dropdown-item">Pet Kuaför &amp; Bakım</a>
+                        <a href="detail.html?id=gunluk-bakim" class="dropdown-item">Günlük Bakım</a>
+                        <a href="detail.html?id=egzersiz-oyun-destegi" class="dropdown-item">Egzersiz &amp; Oyun Desteği</a>
+                        <a href="detail.html?id=saglik-koruyucu-bakim" class="dropdown-item">Sağlık &amp; Koruyucu Bakım</a>
+                        <div class="dropdown-divider"></div>
+                        <a href="service.html" class="dropdown-item fw-bold">Tüm Hizmetler</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">Sayfalar</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="price.html" class="dropdown-item">Paketler</a>
+                        <a href="team.html" class="dropdown-item">Ekibimiz</a>
+                        <a href="testimonial.html" class="dropdown-item">Yorumlar</a>
+                        <a href="blog.html" class="dropdown-item">Duyurular</a>
+                        <a href="istatistik.html" class="dropdown-item">Sayılarla MinikDostum</a>
+                        <a href="sepet.html" class="dropdown-item active">Sepetim</a>
+                    </div>
+                </div>
+
+                <a href="sepet.html" class="btn btn-outline-primary text-uppercase fw-bold px-3 py-2 my-2 my-lg-0 ms-lg-3 d-inline-flex align-items-center gap-2">
+                    <i class="bi bi-cart3"></i>
+                    <span>Sepetim</span>
+                    <span class="badge bg-primary text-white rounded-pill" id="navbarSepetAdet">0</span>
+                </a>
+
+                <a href="contact.html" class="nav-item nav-link nav-contact bg-primary text-white px-5 ms-lg-3">İletişim <i class="bi bi-arrow-right"></i></a>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <main id="main-content">
+        <div class="container py-5">
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-4">
+                <h2 class="text-uppercase border-start border-5 border-primary ps-3 m-0">Alışveriş Sepeti</h2>
+                <span class="badge bg-primary fs-6">Toplam Ürün: <span id="ustSepetSayac">0</span></span>
+            </div>
+
+            <!-- Sepet Boşsa -->
+            <div id="bosSepet" class="bg-white p-5 text-center shadow-sm d-none">
+                <i class="bi bi-cart-x fs-1 text-muted d-block mb-3"></i>
+                <h5 class="mb-2">Sepetiniz şu an boş</h5>
+                <p class="text-muted mb-4">Ürünler sayfasından seçim yaparak alışverişe başlayabilirsiniz.</p>
+                <div class="d-flex justify-content-center gap-2 flex-wrap">
+                    <a href="product.html" class="btn btn-primary text-uppercase fw-bold">Ürünleri İncele</a>
+                </div>
+            </div>
+
+            <!-- Sepet Doluysa -->
+            <div id="doluSepet" class="row g-4 d-none">
+                <div class="col-lg-8">
+                    <div class="bg-white p-4 shadow-sm">
+                        <div class="table-responsive">
+                            <table class="table align-middle mb-0">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Ürün</th>
+                                        <th>Birim Fiyat</th>
+                                        <th style="width: 145px;">Adet</th>
+                                        <th>Toplam</th>
+                                        <th style="width: 70px;">Sil</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="sepetTablo"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="bg-white p-4 shadow-sm border-top border-4 border-primary">
+                        <h5 class="text-uppercase mb-3">Sipariş Özeti</h5>
+                        <div class="d-flex justify-content-between mb-2">
+                            <span class="text-muted">Toplam Ürün Adedi:</span>
+                            <strong id="ozetAdet">0</strong>
+                        </div>
+                        <div class="d-flex justify-content-between border-top pt-3 mb-4">
+                            <span class="fw-bold">Genel Toplam:</span>
+                            <strong class="fs-5 text-primary" id="ozetToplam">₺0</strong>
+                        </div>
+                        <button type="button" id="siparisTamamlaBtn" class="btn btn-primary w-100 text-uppercase fw-bold py-2 mb-2">
+                            Siparişi Tamamla
+                        </button>
+                        <button type="button" id="sepetTemizleBtn" class="btn btn-outline-danger w-100 btn-sm">
+                            Sepeti Temizle
+                        </button>
+                        <div id="siparisMesaj" class="alert alert-success mt-3 mb-0 d-none">
+                            Siparişiniz alındı! (Demo kayıt oluşturuldu.)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-light mt-5 py-5">
+        <div class="container pt-5">
+            <div class="row g-5">
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="text-uppercase border-start border-5 border-primary ps-3 mb-4">İletişim Bilgileri</h5>
+                    <p class="mb-4">MinikDostum Pet &amp; Bakım olarak evcil dostlarınız için buradayız.</p>
+                    <p class="mb-2"><i class="bi bi-geo-alt text-primary me-2"></i>Yenişehir Mah. Demokrasi Cad. No: 42, İzmit / Kocaeli</p>
+                    <p class="mb-2"><i class="bi bi-envelope-open text-primary me-2"></i>info@minikdostum.com</p>
+                    <p class="mb-0"><i class="bi bi-telephone text-primary me-2"></i>+90 (262) 000 00 00</p>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="text-uppercase border-start border-5 border-primary ps-3 mb-4">Hızlı Bağlantılar</h5>
+                    <div class="d-flex flex-column">
+                        <a class="text-body mb-2" href="index.html"><i class="bi bi-arrow-right text-primary me-2"></i>Ana Sayfa</a>
+                        <a class="text-body mb-2" href="about.html"><i class="bi bi-arrow-right text-primary me-2"></i>Hakkımızda</a>
+                        <a class="text-body mb-2" href="about.html#misyon-vizyon"><i class="bi bi-arrow-right text-primary me-2"></i>Misyon-Vizyon</a>
+                        <a class="text-body mb-2" href="service.html"><i class="bi bi-arrow-right text-primary me-2"></i>Hizmetler</a>
+                        <a class="text-body mb-2" href="product.html"><i class="bi bi-arrow-right text-primary me-2"></i>Ürünler</a>
+                        <a class="text-body mb-2" href="istatistik.html"><i class="bi bi-arrow-right text-primary me-2"></i>Sayılarla MinikDostum</a>
+                        <a class="text-body mb-2" href="contact.html"><i class="bi bi-arrow-right text-primary me-2"></i>İletişim</a>
+                        <a class="text-body mb-2" href="sepet.html"><i class="bi bi-arrow-right text-primary me-2"></i>Sepetim</a>
+                        <a class="text-body" href="admin.html"><i class="bi bi-arrow-right text-primary me-2"></i>Admin Paneli</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <h5 class="text-uppercase border-start border-5 border-primary ps-3 mb-4">Sosyal Medya</h5>
+                    <div class="d-flex flex-column gap-3 mb-4">
+                        <a href="https://instagram.com/minikdostum" target="_blank" rel="noopener noreferrer" class="footer-sosyal-link">
+                            <i class="bi bi-instagram"></i>
+                            <span>instagram.com/minikdostum</span>
+                        </a>
+                        <a href="https://twitter.com/minikdostum" target="_blank" rel="noopener noreferrer" class="footer-sosyal-link">
+                            <i class="bi bi-twitter"></i>
+                            <span>twitter.com/minikdostum</span>
+                        </a>
+                        <a href="https://facebook.com/minikdostum" target="_blank" rel="noopener noreferrer" class="footer-sosyal-link">
+                            <i class="bi bi-facebook"></i>
+                            <span>facebook.com/minikdostum</span>
+                        </a>
+                        <a href="https://youtube.com/@minikdostum" target="_blank" rel="noopener noreferrer" class="footer-sosyal-link">
+                            <i class="bi bi-youtube"></i>
+                            <span>youtube.com/@minikdostum</span>
+                        </a>
+                    </div>
+                    <p class="mb-1 small"><strong>Tasarımcı:</strong> Zeynep Umutlu</p>
+                    <p class="mb-0 small text-muted">Hazır HTML şablon üzerine MinikDostum için düzenlenmiştir.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid bg-dark text-white-50 py-4">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-md-6 text-center text-md-start"><p class="mb-md-0">&copy; <a class="text-white" href="index.html">MinikDostum</a>. Tüm Hakları Saklıdır.</p></div>
+                <div class="col-md-6 text-center text-md-end"><p class="mb-0">Tasarım: <span class="text-white">Zeynep Umutlu</span> | Şablon: <a class="text-white" href="https://htmlcodex.com">HTML Codex</a></p></div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const STORAGE_KEY = "md_sepet";
+            const bosSepet = document.getElementById("bosSepet");
+            const doluSepet = document.getElementById("doluSepet");
+            const sepetTablo = document.getElementById("sepetTablo");
+            const siparisMesaj = document.getElementById("siparisMesaj");
+            const ustSepetSayac = document.getElementById("ustSepetSayac");
+            const navSayac = document.getElementById("navbarSepetAdet");
+
+            function fiyatSayiya(fiyatMetni) {
+                const temiz = String(fiyatMetni || "0").replace(/[^\d]/g, "");
+                return parseInt(temiz, 10) || 0;
+            }
+
+            function tlFormat(sayi) {
+                return "₺" + Number(sayi || 0).toLocaleString("tr-TR");
+            }
+
+            function sepetiAl() {
+                try {
+                    const veri = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+                    return Array.isArray(veri) ? veri : [];
+                } catch (e) {
+                    return [];
+                }
+            }
+
+            function sepetiKaydet(liste) {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(liste));
+                renderSepet();
+            }
+
+            window.adetDegistir = function (index, fark) {
+                const sepet = sepetiAl();
+                if (!sepet[index]) return;
+                sepet[index].adet += fark;
+                if (sepet[index].adet <= 0) {
+                    sepet.splice(index, 1);
+                }
+                sepetiKaydet(sepet);
+            };
+
+            window.urunKaldir = function (index) {
+                const sepet = sepetiAl();
+                sepet.splice(index, 1);
+                sepetiKaydet(sepet);
+            };
+
+            function renderSepet() {
+                const sepet = sepetiAl();
+                const toplamAdetGenel = sepet.reduce((top, u) => top + (parseInt(u.adet, 10) || 0), 0);
+                ustSepetSayac.textContent = toplamAdetGenel;
+                if (navSayac) navSayac.textContent = toplamAdetGenel;
+
+                if (sepet.length === 0) {
+                    bosSepet.classList.remove("d-none");
+                    doluSepet.classList.add("d-none");
+                    return;
+                }
+
+                bosSepet.classList.add("d-none");
+                doluSepet.classList.remove("d-none");
+                sepetTablo.innerHTML = "";
+
+                let genelToplam = 0;
+
+                sepet.forEach((item, idx) => {
+                    const birim = fiyatSayiya(item.fiyat);
+                    const satirToplam = birim * item.adet;
+                    genelToplam += satirToplam;
+                    const gorselHtml = item.gorsel
+                        ? `<img src="${item.gorsel}" alt="${item.ad}" class="me-3 rounded bg-light" style="width:48px;height:48px;object-fit:contain;">`
+                        : "";
+
+                    sepetTablo.innerHTML += `
+                                    <tr>
+                                        <td>
+                                            <div class="d-flex align-items-center">
+                                                ${gorselHtml}
+                                                <span class="fw-bold">${item.ad}</span>
+                                            </div>
+                                        </td>
+                                        <td>${tlFormat(birim)}</td>
+                                        <td>
+                                            <div class="btn-group btn-group-sm" role="group">
+                                                <button type="button" class="btn btn-outline-secondary" onclick="adetDegistir(${idx}, -1)">-</button>
+                                                <span class="btn btn-light disabled">${item.adet}</span>
+                                                <button type="button" class="btn btn-outline-secondary" onclick="adetDegistir(${idx}, 1)">+</button>
+                                            </div>
+                                        </td>
+                                        <td class="fw-bold text-primary">${tlFormat(satirToplam)}</td>
+                                        <td>
+                                            <button type="button" class="btn btn-sm btn-outline-danger" onclick="urunKaldir(${idx})">
+                                                <i class="bi bi-trash"></i>
+                                            </button>
+                                        </td>
+                                    </tr>
+                                `;
+                });
+
+                document.getElementById("ozetAdet").textContent = toplamAdetGenel;
+                document.getElementById("ozetToplam").textContent = tlFormat(genelToplam);
+            }
+
+            document.getElementById("sepetTemizleBtn").addEventListener("click", function () {
+                localStorage.removeItem(STORAGE_KEY);
+                siparisMesaj.classList.add("d-none");
+                renderSepet();
+            });
+
+            document.getElementById("siparisTamamlaBtn").addEventListener("click", function () {
+                siparisMesaj.classList.remove("d-none");
+            });
+
+            renderSepet();
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,597 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="utf-8">
+    <title>MinikDostum - Admin Paneli</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <link href="img/favicon.ico" rel="icon">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&family=Roboto:wght@700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <style>
+        .skip-link {
+            position: absolute;
+            left: -9999px;
+            top: 0;
+            background: #7ab730;
+            color: #ffffff;
+            padding: 8px 14px;
+            z-index: 10000;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+            .skip-link:focus {
+                left: 12px;
+                top: 12px;
+            }
+
+        .admin-sidebar {
+            min-height: calc(100vh - 76px);
+        }
+
+        .admin-nav-link {
+            color: rgba(255, 255, 255, 0.8);
+            padding: 12px 16px;
+            display: block;
+            text-decoration: none;
+            border-left: 4px solid transparent;
+        }
+
+            .admin-nav-link:hover,
+            .admin-nav-link.active {
+                background: rgba(255, 255, 255, 0.08);
+                color: #ffffff;
+                border-left-color: #7ab730;
+            }
+
+        .footer-sosyal-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: #495057;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+            .footer-sosyal-link:hover {
+                color: #7ab730;
+            }
+
+            .footer-sosyal-link i {
+                width: 34px;
+                height: 34px;
+                border: 1px solid #7ab730;
+                background: #ffffff;
+                color: #7ab730;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 1rem;
+                transition: all 0.2s ease;
+            }
+
+            .footer-sosyal-link:hover i {
+                background: #7ab730;
+                color: #ffffff;
+            }
+    </style>
+</head>
+
+<body class="bg-light">
+    <a href="#main-content" class="skip-link">Ana içeriğe geç</a>
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light shadow-sm py-3 py-lg-0 px-3 px-lg-0">
+        <a href="index.html" class="navbar-brand ms-lg-5">
+            <h1 class="m-0 text-uppercase text-dark"><i class="bi bi-shop fs-1 text-primary me-3"></i>MinikDostum</h1>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-label="Menüyü aç">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto py-0 align-items-lg-center">
+                <a href="index.html" class="nav-item nav-link">Ana Sayfa</a>
+
+                <div class="nav-item dropdown">
+                    <a href="about.html" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Hakkımızda</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="about.html" class="dropdown-item">Hakkımızda Sayfası</a>
+                        <a href="about.html#misyon-vizyon" class="dropdown-item">Misyon-Vizyon</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="product.html" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Ürünlerimiz</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="product.html" class="dropdown-item">Tüm Ürünler (Seçim Yapın)</a>
+                        <a href="product.html?kategori=mama" class="dropdown-item">Mamalarımız</a>
+                        <a href="product.html?kategori=balik" class="dropdown-item">Balıklarımız İçin</a>
+                        <a href="product.html?kategori=ekipman" class="dropdown-item">Ekipman &amp; Bakım</a>
+                        <a href="index.html#askida-mama" class="dropdown-item">Askıda Mama</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="service.html" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Birimlerimiz</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="detail.html?id=konaklama-destegi" class="dropdown-item">Konaklama Desteği</a>
+                        <a href="detail.html?id=beslenme-danismanligi" class="dropdown-item">Beslenme Danışmanlığı</a>
+                        <a href="detail.html?id=pet-kuafor-bakim" class="dropdown-item">Pet Kuaför &amp; Bakım</a>
+                        <a href="detail.html?id=gunluk-bakim" class="dropdown-item">Günlük Bakım</a>
+                        <a href="detail.html?id=egzersiz-oyun-destegi" class="dropdown-item">Egzersiz &amp; Oyun Desteği</a>
+                        <a href="detail.html?id=saglik-koruyucu-bakim" class="dropdown-item">Sağlık &amp; Koruyucu Bakım</a>
+                        <div class="dropdown-divider"></div>
+                        <a href="service.html" class="dropdown-item fw-bold">Tüm Hizmetler</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Sayfalar</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="price.html" class="dropdown-item">Paketler</a>
+                        <a href="team.html" class="dropdown-item">Ekibimiz</a>
+                        <a href="testimonial.html" class="dropdown-item">Yorumlar</a>
+                        <a href="blog.html" class="dropdown-item">Duyurular</a>
+                        <a href="istatistik.html" class="dropdown-item">Sayılarla MinikDostum</a>
+                        <a href="sepet.html" class="dropdown-item">Sepetim</a>
+                    </div>
+                </div>
+
+                <a href="sepet.html" class="btn btn-outline-primary text-uppercase fw-bold px-3 py-2 my-2 my-lg-0 ms-lg-3 d-inline-flex align-items-center gap-2">
+                    <i class="bi bi-cart3"></i>
+                    <span>Sepetim</span>
+                    <span class="badge bg-primary text-white rounded-pill" id="navbarSepetAdet">0</span>
+                </a>
+
+                <button id="logoutBtn" type="button" class="btn btn-danger btn-sm text-uppercase fw-bold px-3 py-2 my-2 my-lg-0 ms-lg-2 d-none">
+                    <i class="bi bi-box-arrow-right me-1"></i>Çıkış
+                </button>
+
+                <a href="contact.html" class="nav-item nav-link nav-contact bg-primary text-white px-5 ms-lg-3">İletişim <i class="bi bi-arrow-right"></i></a>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <main id="main-content">
+        <!-- Giriş Ekranı -->
+        <div id="loginSection" class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-md-5">
+                    <div class="bg-white p-4 p-md-5 shadow-sm border-top border-5 border-primary">
+                        <h4 class="text-uppercase mb-4 text-center">Yönetici Girişi</h4>
+                        <form id="loginForm">
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">Kullanıcı Adı</label>
+                                <input type="text" id="loginUser" class="form-control" placeholder="Kullanıcı adı" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">Şifre</label>
+                                <input type="password" id="loginPass" class="form-control" placeholder="Şifre" required>
+                            </div>
+                            <div id="loginError" class="text-danger small mb-3 d-none">Kullanıcı adı veya şifre hatalı.</div>
+                            <button type="submit" class="btn btn-primary w-100 text-uppercase fw-bold py-2">Giriş Yap</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Yönetim Paneli -->
+        <div id="dashboardSection" class="container-fluid d-none">
+            <div class="row">
+                <!-- Sol Menü -->
+                <div class="col-md-3 col-lg-2 bg-dark text-white p-0 admin-sidebar">
+                    <div class="p-3 border-bottom border-secondary small text-uppercase text-white-50">Yönetim Menüsü</div>
+                    <a href="#ozet" class="admin-nav-link active" data-tab="ozet"><i class="bi bi-speedometer2 me-2"></i>Genel Özet</a>
+                    <a href="#duyurular" class="admin-nav-link" data-tab="duyurular"><i class="bi bi-megaphone me-2"></i>Duyuru Yönetimi</a>
+                    <a href="#urunler" class="admin-nav-link" data-tab="urunler"><i class="bi bi-box-seam me-2"></i>Ürün Listesi</a>
+                </div>
+
+                <!-- Sağ İçerik -->
+                <div class="col-md-9 col-lg-10 p-4">
+                    <!-- Genel Özet -->
+                    <div id="tab-ozet" class="admin-tab">
+                        <h3 class="text-uppercase mb-4">Genel Bakış</h3>
+                        <div class="row g-4 mb-4">
+                            <div class="col-sm-6 col-lg-3">
+                                <div class="bg-white p-4 border-start border-4 border-primary shadow-sm">
+                                    <div class="text-muted small text-uppercase">Toplam Ürün</div>
+                                    <div class="fs-2 fw-bold text-dark" id="statUrun">12</div>
+                                </div>
+                            </div>
+                            <div class="col-sm-6 col-lg-3">
+                                <div class="bg-white p-4 border-start border-4 border-primary shadow-sm">
+                                    <div class="text-muted small text-uppercase">Bakım Hizmeti</div>
+                                    <div class="fs-2 fw-bold text-dark">6</div>
+                                </div>
+                            </div>
+                            <div class="col-sm-6 col-lg-3">
+                                <div class="bg-white p-4 border-start border-4 border-primary shadow-sm">
+                                    <div class="text-muted small text-uppercase">Aktif Duyuru</div>
+                                    <div class="fs-2 fw-bold text-dark" id="statDuyuru">6</div>
+                                </div>
+                            </div>
+                            <div class="col-sm-6 col-lg-3">
+                                <div class="bg-white p-4 border-start border-4 border-primary shadow-sm">
+                                    <div class="text-muted small text-uppercase">Şube</div>
+                                    <div class="fs-2 fw-bold text-dark">İzmit</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-white p-4 shadow-sm">
+                            <h5 class="text-uppercase mb-2">Hoş Geldiniz</h5>
+                            <p class="mb-0 text-muted">Sol menüden duyuru ve kampanyaları yönetebilir, ürün ekleyip fiyat listesini güncelleyebilirsiniz. Değişiklikler tarayıcı belleğinde (<code>md_duyurular</code> ve <code>md_urunler</code>) saklanarak ilgili sayfalara yansır.</p>
+                        </div>
+                    </div>
+
+                    <!-- Duyuru Yönetimi -->
+                    <div id="tab-duyurular" class="admin-tab d-none">
+                        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+                            <h3 class="text-uppercase mb-0">Duyuru &amp; Kampanya Yönetimi</h3>
+                            <button type="button" id="resetDuyuruBtn" class="btn btn-sm btn-outline-secondary">Varsayılan Duyurulara Dön</button>
+                        </div>
+                        <div class="bg-white p-4 shadow-sm mb-4">
+                            <h5 class="text-uppercase mb-3">Yeni Duyuru Ekle</h5>
+                            <form id="adminDuyuruForm" class="row g-3">
+                                <div class="col-md-6">
+                                    <input type="text" id="admDuyuruBaslik" class="form-control" placeholder="Duyuru Başlığı *" required>
+                                </div>
+                                <div class="col-md-3">
+                                    <select id="admDuyuruTur" class="form-select">
+                                        <option value="Kampanya">Kampanya</option>
+                                        <option value="Fırsat">Fırsat</option>
+                                        <option value="Duyuru">Duyuru</option>
+                                        <option value="Pet Bakım">Pet Bakım</option>
+                                        <option value="Beslenme">Beslenme</option>
+                                        <option value="Günlük Bakım">Günlük Bakım</option>
+                                        <option value="Ürünler">Ürünler</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-3">
+                                    <input type="text" id="admDuyuruTarih" class="form-control" value="06 Ara 2026">
+                                </div>
+                                <div class="col-12">
+                                    <input type="text" id="admDuyuruOzet" class="form-control" placeholder="Duyuru kartında görünecek kısa özet *" required>
+                                </div>
+                                <div class="col-12">
+                                    <textarea id="admDuyuruOzetDetay" class="form-control" rows="2" placeholder="Ayrıntılı açıklama (isteğe bağlı)"></textarea>
+                                </div>
+                                <div class="col-12 d-flex align-items-center gap-3">
+                                    <button type="submit" class="btn btn-primary text-uppercase fw-bold">Duyuruyu Ekle</button>
+                                    <span id="admDuyuruMesaj" class="small text-success fw-bold"></span>
+                                </div>
+                            </form>
+                        </div>
+
+                        <div class="bg-white p-4 shadow-sm">
+                            <h5 class="text-uppercase mb-3">Kayıtlı Duyurular</h5>
+                            <div class="table-responsive">
+                                <table class="table table-bordered align-middle mb-0">
+                                    <thead class="table-light">
+                                        <tr>
+                                            <th>Tür</th>
+                                            <th>Başlık</th>
+                                            <th>Tarih</th>
+                                            <th style="width: 90px;">İşlem</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="adminDuyuruTablo"></tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ürün Listesi -->
+                    <div id="tab-urunler" class="admin-tab d-none">
+                        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+                            <h3 class="text-uppercase mb-0">Ürün &amp; Fiyat Yönetimi</h3>
+                            <button type="button" id="resetUrunBtn" class="btn btn-sm btn-outline-secondary">Varsayılan Ürünlere Dön</button>
+                        </div>
+                        <div class="bg-white p-4 shadow-sm mb-4">
+                            <form id="adminUrunForm" class="row g-3">
+                                <div class="col-md-6">
+                                    <input type="text" id="admUrunAd" class="form-control" placeholder="Ürün Adı *" required>
+                                </div>
+                                <div class="col-md-4">
+                                    <input type="text" id="admUrunFiyat" class="form-control" placeholder="Fiyat (örn: ₺550) *" required>
+                                </div>
+                                <div class="col-md-2">
+                                    <button type="submit" class="btn btn-primary w-100 fw-bold">Ekle</button>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="bg-white p-4 shadow-sm">
+                            <div class="table-responsive">
+                                <table class="table table-bordered align-middle mb-0">
+                                    <thead class="table-light">
+                                        <tr>
+                                            <th>Ürün Adı</th>
+                                            <th>Fiyat</th>
+                                            <th style="width: 170px;">İşlem</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="adminUrunTablo"></tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-light mt-5 py-5">
+        <div class="container pt-5">
+            <div class="row g-5">
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="text-uppercase border-start border-5 border-primary ps-3 mb-4">İletişim Bilgileri</h5>
+                    <p class="mb-4">MinikDostum Pet &amp; Bakım olarak evcil dostlarınız için buradayız.</p>
+                    <p class="mb-2"><i class="bi bi-geo-alt text-primary me-2"></i>Yenişehir Mah. Demokrasi Cad. No: 42, İzmit / Kocaeli</p>
+                    <p class="mb-2"><i class="bi bi-envelope-open text-primary me-2"></i>info@minikdostum.com</p>
+                    <p class="mb-0"><i class="bi bi-telephone text-primary me-2"></i>+90 (262) 000 00 00</p>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="text-uppercase border-start border-5 border-primary ps-3 mb-4">Hızlı Bağlantılar</h5>
+                    <div class="d-flex flex-column">
+                        <a class="text-body mb-2" href="index.html"><i class="bi bi-arrow-right text-primary me-2"></i>Ana Sayfa</a>
+                        <a class="text-body mb-2" href="about.html"><i class="bi bi-arrow-right text-primary me-2"></i>Hakkımızda</a>
+                        <a class="text-body mb-2" href="about.html#misyon-vizyon"><i class="bi bi-arrow-right text-primary me-2"></i>Misyon-Vizyon</a>
+                        <a class="text-body mb-2" href="service.html"><i class="bi bi-arrow-right text-primary me-2"></i>Hizmetler</a>
+                        <a class="text-body mb-2" href="product.html"><i class="bi bi-arrow-right text-primary me-2"></i>Ürünler</a>
+                        <a class="text-body mb-2" href="istatistik.html"><i class="bi bi-arrow-right text-primary me-2"></i>Sayılarla MinikDostum</a>
+                        <a class="text-body mb-2" href="contact.html"><i class="bi bi-arrow-right text-primary me-2"></i>İletişim</a>
+                        <a class="text-body mb-2" href="sepet.html"><i class="bi bi-arrow-right text-primary me-2"></i>Sepetim</a>
+                        <a class="text-body" href="admin.html"><i class="bi bi-arrow-right text-primary me-2"></i>Admin Paneli</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <h5 class="text-uppercase border-start border-5 border-primary ps-3 mb-4">Sosyal Medya</h5>
+                    <div class="d-flex flex-column gap-3 mb-4">
+                        <a href="https://instagram.com/minikdostum" target="_blank" rel="noopener noreferrer" class="footer-sosyal-link">
+                            <i class="bi bi-instagram"></i>
+                            <span>instagram.com/minikdostum</span>
+                        </a>
+                        <a href="https://twitter.com/minikdostum" target="_blank" rel="noopener noreferrer" class="footer-sosyal-link">
+                            <i class="bi bi-twitter"></i>
+                            <span>twitter.com/minikdostum</span>
+                        </a>
+                        <a href="https://facebook.com/minikdostum" target="_blank" rel="noopener noreferrer" class="footer-sosyal-link">
+                            <i class="bi bi-facebook"></i>
+                            <span>facebook.com/minikdostum</span>
+                        </a>
+                        <a href="https://youtube.com/@minikdostum" target="_blank" rel="noopener noreferrer" class="footer-sosyal-link">
+                            <i class="bi bi-youtube"></i>
+                            <span>youtube.com/@minikdostum</span>
+                        </a>
+                    </div>
+                    <p class="mb-1 small"><strong>Tasarımcı:</strong> Zeynep Umutlu</p>
+                    <p class="mb-0 small text-muted">Hazır HTML şablon üzerine MinikDostum için düzenlenmiştir.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid bg-dark text-white-50 py-4">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-md-6 text-center text-md-start"><p class="mb-md-0">&copy; <a class="text-white" href="index.html">MinikDostum</a>. Tüm Hakları Saklıdır.</p></div>
+                <div class="col-md-6 text-center text-md-end"><p class="mb-0">Tasarım: <span class="text-white">Zeynep Umutlu</span> | Şablon: <a class="text-white" href="https://htmlcodex.com">HTML Codex</a></p></div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            function escapeHtml(str) {
+                return String(str || "")
+                    .replace(/&/g, "&amp;")
+                    .replace(/</g, "&lt;")
+                    .replace(/>/g, "&gt;")
+                    .replace(/"/g, "&quot;");
+            }
+
+            function normalizeFiyat(deger) {
+                const temiz = String(deger || "").trim();
+                if (!temiz) return "₺0";
+                return temiz.startsWith("₺") ? temiz : "₺" + temiz;
+            }
+
+            const sayacEl = document.getElementById("navbarSepetAdet");
+            if (sayacEl) {
+                try {
+                    const sepet = JSON.parse(localStorage.getItem("md_sepet") || "[]");
+                    const toplam = Array.isArray(sepet) ? sepet.reduce((t, i) => t + (parseInt(i.adet, 10) || 0), 0) : 0;
+                    sayacEl.textContent = toplam;
+                } catch (e) { }
+            }
+
+            const loginSection = document.getElementById("loginSection");
+            const dashboardSection = document.getElementById("dashboardSection");
+            const logoutBtn = document.getElementById("logoutBtn");
+            const loginError = document.getElementById("loginError");
+
+            function checkAuth() {
+                const isLogged = sessionStorage.getItem("md_admin") === "1";
+                loginSection.classList.toggle("d-none", isLogged);
+                dashboardSection.classList.toggle("d-none", !isLogged);
+                logoutBtn.classList.toggle("d-none", !isLogged);
+            }
+
+            document.getElementById("loginForm").addEventListener("submit", function (e) {
+                e.preventDefault();
+                const u = document.getElementById("loginUser").value.trim();
+                const p = document.getElementById("loginPass").value.trim();
+                if (u === "admin" && p === "1234") {
+                    sessionStorage.setItem("md_admin", "1");
+                    loginError.classList.add("d-none");
+                    checkAuth();
+                } else {
+                    loginError.classList.remove("d-none");
+                }
+            });
+
+            logoutBtn.addEventListener("click", function () {
+                sessionStorage.removeItem("md_admin");
+                checkAuth();
+            });
+
+            document.querySelectorAll(".admin-nav-link").forEach(function (link) {
+                link.addEventListener("click", function (e) {
+                    e.preventDefault();
+                    document.querySelectorAll(".admin-nav-link").forEach(l => l.classList.remove("active"));
+                    this.classList.add("active");
+                    const tab = this.getAttribute("data-tab");
+                    document.querySelectorAll(".admin-tab").forEach(t => t.classList.add("d-none"));
+                    document.getElementById("tab-" + tab).classList.remove("d-none");
+                });
+            });
+
+            const defaultDuyurular = [
+                { tur: "Kampanya", baslik: "Yeni Kedi & Köpek Mamalarında %15 Hoş Geldin Fırsatı", tarih: "24 Kas 2026", ozet: "İzmit şubemizde seçili mama çeşitlerinde tanışma indirimi.", icerik: "Yeni kedi ve köpek mamalarında geçerli %15 hoş geldin fırsatını İzmit merkez şubemizde inceleyebilirsiniz." },
+                { tur: "Fırsat", baslik: "Hafta İçi Pet Kuaför & Tüy Bakım Randevuları Açıldı", tarih: "18 Kas 2026", ozet: "Hafta içi banyo, tarama ve tüy bakım seansları için yerinizi ayırtın.", icerik: "Dostunuzun tüy yapısına uygun nazik bakım ve kuaför seansları hafta içi planlı olarak sunulmaktadır." },
+                { tur: "Duyuru", baslik: "Akvaryum, Fanus ve Balık Yemlerinde Yeni Seri", tarih: "12 Kas 2026", ozet: "Cam fanus setleri ve pul/granül balık yemleri mağazamızda.", icerik: "Ev ve masaüstü kullanımına uygun fanus setleri ve günlük balık yemleri raflarımızda yerini aldı." },
+                { tur: "Kampanya", baslik: "Yavru Dostu Mama ve Aksesuar Paketlerinde Avantaj", tarih: "08 Kas 2026", ozet: "Gelişim dönemindeki dostlar için mama ve ekipman seçenekleri.", icerik: "Yavru kedi ve köpekler için dengeli kuru mama ve günlük bakım ürünlerinde avantajlı seçenekler sunuluyor." },
+                { tur: "Fırsat", baslik: "Düzenli Kum ve Bakım Ürünlerinde Çoklu Alım Fırsatı", tarih: "03 Kas 2026", ozet: "Topaklanan kedi kumu ve günlük bakım ürünlerinde çoklu alım avantajı.", icerik: "Ev içi hijyen ve günlük bakım rutinini kolaylaştıran ürünlerde çoklu alım fırsatlarından yararlanabilirsiniz." },
+                { tur: "Duyuru", baslik: "İzmit Şubesinde Mevsimsel Bakım ve Danışmanlık Günleri", tarih: "29 Eki 2026", ozet: "Mevsim geçişlerinde beslenme ve bakım önerileri için şubemize uğrayın.", icerik: "Yenişehir Mah. Demokrasi Cad. No: 42, İzmit şubemizde mevsimsel bakım, pati/tüy sağlığı ve mama seçimi hakkında bilgi alabilirsiniz." }
+            ];
+
+            let duyurular = JSON.parse(localStorage.getItem("md_duyurular") || "null");
+            if (!Array.isArray(duyurular) || duyurular.length === 0) {
+                duyurular = defaultDuyurular.slice();
+                localStorage.setItem("md_duyurular", JSON.stringify(duyurular));
+            }
+
+            function renderDuyurular() {
+                const tbody = document.getElementById("adminDuyuruTablo");
+                tbody.innerHTML = "";
+                duyurular.forEach((d, i) => {
+                    tbody.innerHTML += `<tr>
+                                <td><span class="badge bg-primary">${escapeHtml(d.tur)}</span></td>
+                                <td>${escapeHtml(d.baslik)}</td>
+                                <td>${escapeHtml(d.tarih)}</td>
+                                <td><button type="button" class="btn btn-sm btn-outline-danger" onclick="silDuyuru(${i})">Sil</button></td>
+                            </tr>`;
+                });
+                document.getElementById("statDuyuru").textContent = duyurular.length;
+                localStorage.setItem("md_duyurular", JSON.stringify(duyurular));
+            }
+
+            window.silDuyuru = function (i) {
+                duyurular.splice(i, 1);
+                renderDuyurular();
+            };
+
+            document.getElementById("resetDuyuruBtn").addEventListener("click", function () {
+                duyurular = defaultDuyurular.slice();
+                renderDuyurular();
+            });
+
+            document.getElementById("adminDuyuruForm").addEventListener("submit", function (e) {
+                e.preventDefault();
+                const baslik = document.getElementById("admDuyuruBaslik").value.trim();
+                const ozet = document.getElementById("admDuyuruOzet").value.trim();
+                const detay = document.getElementById("admDuyuruOzetDetay").value.trim();
+                if (!baslik || !ozet) return;
+
+                duyurular.unshift({
+                    tur: document.getElementById("admDuyuruTur").value,
+                    baslik: baslik,
+                    tarih: document.getElementById("admDuyuruTarih").value.trim() || "06 Ara 2026",
+                    ozet: ozet,
+                    icerik: detay || ozet
+                });
+                this.reset();
+                document.getElementById("admDuyuruTarih").value = "06 Ara 2026";
+                renderDuyurular();
+                const msg = document.getElementById("admDuyuruMesaj");
+                if (msg) {
+                    msg.textContent = "Duyuru kaydedildi.";
+                    setTimeout(() => { msg.textContent = ""; }, 2500);
+                }
+            });
+
+            const defaultUrunler = [
+                { ad: "Kuzu Etli Köpek Maması", fiyat: "₺1.250" },
+                { ad: "Somonlu Kedi Maması", fiyat: "₺980" },
+                { ad: "Topaklanan Kedi Kumu", fiyat: "₺460" },
+                { ad: "Cam Fanus & Su Seti", fiyat: "₺740" },
+                { ad: "Pul & Granül Balık Yemi", fiyat: "₺290" },
+                { ad: "Kuş Kafesi & Tünek Seti", fiyat: "₺1.420" },
+                { ad: "Akıllı Mama Kabı", fiyat: "₺1.690" },
+                { ad: "Doğal Ödül Bisküvisi", fiyat: "₺340" },
+                { ad: "Tüy Bakım Şampuanı", fiyat: "₺490" },
+                { ad: "Yavru Dostu Kuru Mama", fiyat: "₺890" },
+                { ad: "Gezdirme Tasması Seti", fiyat: "₺560" },
+                { ad: "Pati & Bakım Kiti", fiyat: "₺420" }
+            ];
+
+            let urunler = JSON.parse(localStorage.getItem("md_urunler") || "null");
+            if (!Array.isArray(urunler) || urunler.length === 0) {
+                urunler = defaultUrunler.slice();
+                localStorage.setItem("md_urunler", JSON.stringify(urunler));
+            }
+
+            function renderUrunler() {
+                const tbody = document.getElementById("adminUrunTablo");
+                tbody.innerHTML = "";
+                urunler.forEach((u, i) => {
+                    tbody.innerHTML += `<tr>
+                                <td>${escapeHtml(u.ad)}</td>
+                                <td class="fw-bold text-primary">${escapeHtml(u.fiyat)}</td>
+                                <td>
+                                    <button type="button" class="btn btn-sm btn-outline-primary me-1" onclick="duzenleFiyat(${i})">Fiyat</button>
+                                    <button type="button" class="btn btn-sm btn-outline-danger" onclick="silUrun(${i})">Sil</button>
+                                </td>
+                            </tr>`;
+                });
+                document.getElementById("statUrun").textContent = urunler.length;
+                localStorage.setItem("md_urunler", JSON.stringify(urunler));
+            }
+
+            window.duzenleFiyat = function (i) {
+                const mevcut = urunler[i];
+                if (!mevcut) return;
+                const yeni = prompt(`${mevcut.ad} için yeni fiyatı girin:`, mevcut.fiyat);
+                if (yeni && yeni.trim()) {
+                    urunler[i].fiyat = normalizeFiyat(yeni);
+                    renderUrunler();
+                }
+            };
+
+            window.silUrun = function (i) {
+                urunler.splice(i, 1);
+                renderUrunler();
+            };
+
+            document.getElementById("resetUrunBtn").addEventListener("click", function () {
+                urunler = defaultUrunler.slice();
+                renderUrunler();
+            });
+
+            document.getElementById("adminUrunForm").addEventListener("submit", function (e) {
+                e.preventDefault();
+                const ad = document.getElementById("admUrunAd").value.trim();
+                const fiyat = normalizeFiyat(document.getElementById("admUrunFiyat").value);
+                if (!ad || !document.getElementById("admUrunFiyat").value.trim()) return;
+                urunler.unshift({ ad: ad, fiyat: fiyat });
+                this.reset();
+                renderUrunler();
+            });
+
+            checkAuth();
+            renderDuyurular();
+            renderUrunler();
+        });
+    </script>
+</body>
+
+</html>

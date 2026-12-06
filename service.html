@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="utf-8">
+    <title>MinikDostum - Hizmetlerimiz</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="MinikDostum, Pet Shop, İzmit Kocaeli, Hizmetler" name="keywords">
+    <meta content="MinikDostum Pet &amp; Bakım hizmetleri, müşteri yorumları ve bakım paketleri" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&family=Roboto:wght@700&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="lib/flaticon/font/flaticon.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+
+    <style>
+        .skip-link {
+            position: absolute;
+            left: -9999px;
+            top: 0;
+            background: #7ab730;
+            color: #ffffff;
+            padding: 8px 14px;
+            z-index: 10000;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+            .skip-link:focus {
+                left: 12px;
+                top: 12px;
+            }
+
+        .footer-sosyal-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: #495057;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+            .footer-sosyal-link:hover {
+                color: #7ab730;
+            }
+
+            .footer-sosyal-link i {
+                width: 34px;
+                height: 34px;
+                border: 1px solid #7ab730;
+                background: #ffffff;
+                color: #7ab730;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 1rem;
+                transition: all 0.2s ease;
+            }
+
+            .footer-sosyal-link:hover i {
+                background: #7ab730;
+                color: #ffffff;
+            }
+    </style>
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Ana içeriğe geç</a>
+
+    <!-- Topbar Start -->
+    <div class="container-fluid border-bottom d-none d-lg-block">
+        <div class="row gx-0">
+            <div class="col-lg-4 text-center py-2">
+                <div class="d-inline-flex align-items-center">
+                    <i class="bi bi-geo-alt fs-1 text-primary me-3"></i>
+                    <div class="text-start">
+                        <h6 class="text-uppercase mb-1">Adresimiz</h6>
+                        <span>Yenişehir Mah. Demokrasi Cad. No: 42, İzmit / Kocaeli</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 text-center border-start border-end py-2">
+                <div class="d-inline-flex align-items-center">
+                    <i class="bi bi-envelope-open fs-1 text-primary me-3"></i>
+                    <div class="text-start">
+                        <h6 class="text-uppercase mb-1">E-Posta</h6>
+                        <span>info@minikdostum.com</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 text-center py-2">
+                <div class="d-inline-flex align-items-center">
+                    <i class="bi bi-phone-vibrate fs-1 text-primary me-3"></i>
+                    <div class="text-start">
+                        <h6 class="text-uppercase mb-1">İletişim</h6>
+                        <span>+90 (262) 000 00 00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light shadow-sm py-3 py-lg-0 px-3 px-lg-0 mb-5">
+        <a href="index.html" class="navbar-brand ms-lg-5">
+            <h1 class="m-0 text-uppercase text-dark"><i class="bi bi-shop fs-1 text-primary me-3"></i>MinikDostum</h1>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Menüyü Aç/Kapat">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto py-0 align-items-lg-center">
+                <a href="index.html" class="nav-item nav-link">Ana Sayfa</a>
+
+                <div class="nav-item dropdown">
+                    <a href="about.html" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Hakkımızda</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="about.html" class="dropdown-item">Hakkımızda Sayfası</a>
+                        <a href="about.html#misyon-vizyon" class="dropdown-item">Misyon-Vizyon</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="product.html" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Ürünlerimiz</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="product.html" class="dropdown-item">Tüm Ürünler (Seçim Yapın)</a>
+                        <a href="product.html?kategori=mama" class="dropdown-item">Mamalarımız</a>
+                        <a href="product.html?kategori=balik" class="dropdown-item">Balıklarımız İçin</a>
+                        <a href="product.html?kategori=ekipman" class="dropdown-item">Ekipman &amp; Bakım</a>
+                        <a href="index.html#askida-mama" class="dropdown-item">Askıda Mama</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="service.html" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">Birimlerimiz</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="detail.html?id=konaklama-destegi" class="dropdown-item">Konaklama Desteği</a>
+                        <a href="detail.html?id=beslenme-danismanligi" class="dropdown-item">Beslenme Danışmanlığı</a>
+                        <a href="detail.html?id=pet-kuafor-bakim" class="dropdown-item">Pet Kuaför &amp; Bakım</a>
+                        <a href="detail.html?id=gunluk-bakim" class="dropdown-item">Günlük Bakım</a>
+                        <a href="detail.html?id=egzersiz-oyun-destegi" class="dropdown-item">Egzersiz &amp; Oyun Desteği</a>
+                        <a href="detail.html?id=saglik-koruyucu-bakim" class="dropdown-item">Sağlık &amp; Koruyucu Bakım</a>
+                        <div class="dropdown-divider"></div>
+                        <a href="service.html" class="dropdown-item fw-bold">Tüm Hizmetler</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Sayfalar</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="price.html" class="dropdown-item">Paketler</a>
+                        <a href="team.html" class="dropdown-item">Ekibimiz</a>
+                        <a href="testimonial.html" class="dropdown-item">Yorumlar</a>
+                        <a href="blog.html" class="dropdown-item">Duyurular</a>
+                        <a href="istatistik.html" class="dropdown-item">Sayılarla MinikDostum</a>
+                        <a href="sepet.html" class="dropdown-item">Sepetim</a>
+                    </div>
+                </div>
+
+                <a href="sepet.html" class="btn btn-outline-primary text-uppercase fw-bold px-3 py-2 my-2 my-lg-0 ms-lg-3 d-inline-flex align-items-center gap-2">
+                    <i class="bi bi-cart3"></i>
+                    <span>Sepetim</span>
+                    <span class="badge bg-primary text-white rounded-pill" id="navbarSepetAdet">0</span>
+                </a>
+
+                <a href="contact.html" class="nav-item nav-link nav-contact bg-primary text-white px-5 ms-lg-3">İletişim <i class="bi bi-arrow-right"></i></a>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <main id="main-content">
+        <!-- Services Start -->
+        <div class="container-fluid py-5">
+            <div class="container">
+                <div class="border-start border-5 border-primary ps-5 mb-5" style="max-width: 600px;">
+                    <h6 class="text-primary text-uppercase">Hizmetler</h6>
+                    <h1 class="display-5 text-uppercase mb-0">Bakım ve Destek Hizmetlerimiz</h1>
+                </div>
+                <div class="row g-5">
+                    <div class="col-md-6">
+                        <div class="service-item bg-light d-flex p-4 h-100">
+                            <i class="flaticon-house display-1 text-primary me-4"></i>
+                            <div>
+                                <h5 class="text-uppercase mb-3">Konaklama Desteği</h5>
+                                <p>Güvenli, temiz ve düzenli ortamda evcil dostlarınız için konaklama ve bakım desteği.</p>
+                                <a class="text-primary text-uppercase" href="detail.html?id=konaklama-destegi">Detay<i class="bi bi-chevron-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="service-item bg-light d-flex p-4 h-100">
+                            <i class="flaticon-food display-1 text-primary me-4"></i>
+                            <div>
+                                <h5 class="text-uppercase mb-3">Beslenme Danışmanlığı</h5>
+                                <p>Yaş, tür ve hassasiyetlere uygun mama seçimi ve porsiyon bilgilendirmesi.</p>
+                                <a class="text-primary text-uppercase" href="detail.html?id=beslenme-danismanligi">Detay<i class="bi bi-chevron-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="service-item bg-light d-flex p-4 h-100">
+                            <i class="flaticon-grooming display-1 text-primary me-4"></i>
+                            <div>
+                                <h5 class="text-uppercase mb-3">Pet Kuaför &amp; Bakım</h5>
+                                <p>Tüy tarama, banyo, tırnak bakımı ve pati hijyeni uygulamaları.</p>
+                                <a class="text-primary text-uppercase" href="detail.html?id=pet-kuafor-bakim">Detay<i class="bi bi-chevron-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="service-item bg-light d-flex p-4 h-100">
+                            <i class="flaticon-cat display-1 text-primary me-4"></i>
+                            <div>
+                                <h5 class="text-uppercase mb-3">Günlük Bakım</h5>
+                                <p>Gün içi beslenme, taze su ve rutin düzeni için özenli takip desteği.</p>
+                                <a class="text-primary text-uppercase" href="detail.html?id=gunluk-bakim">Detay<i class="bi bi-chevron-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="service-item bg-light d-flex p-4 h-100">
+                            <i class="flaticon-dog display-1 text-primary me-4"></i>
+                            <div>
+                                <h5 class="text-uppercase mb-3">Oyun &amp; Aktivite</h5>
+                                <p>Dostlarınızın enerjisini dengeli atmalarına yardımcı eğlenceli oyun ve eşya önerileri.</p>
+                                <a class="text-primary text-uppercase" href="detail.html?id=egzersiz-oyun-destegi">Detay<i class="bi bi-chevron-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="service-item bg-light d-flex p-4 h-100">
+                            <i class="flaticon-vaccine display-1 text-primary me-4"></i>
+                            <div>
+                                <h5 class="text-uppercase mb-3">Mevsimsel Sağlık &amp; Bakım</h5>
+                                <p>Mevsim geçişlerinde tüy, pati ve günlük rutin bakımına yönelik bilgilendirme desteği.</p>
+                                <a class="text-primary text-uppercase" href="detail.html?id=saglik-koruyucu-bakim">Detay<i class="bi bi-chevron-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Services End -->
+        <!-- Bilgi ve Randevu Al Start -->
+        <div class="container-fluid pb-5" id="bilgi-randevu">
+            <div class="container">
+                <div class="bg-primary text-white p-4 p-lg-5">
+                    <div class="row g-4 align-items-center">
+                        <div class="col-lg-7">
+                            <h6 class="text-uppercase text-white-50 mb-2">Bilgi ve Randevu</h6>
+                            <h2 class="display-6 text-uppercase text-white mb-3">Bilgi ve Randevu Al</h2>
+                            <p class="mb-0">Konaklama, beslenme danışmanlığı, pet kuaför, günlük bakım, oyun ve sağlık bakımı hizmetlerimiz hakkında bilgi almak veya İzmit şubemizden randevu oluşturmak için bize ulaşabilirsiniz.</p>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="d-flex flex-column gap-3">
+                                <a href="contact.html" class="btn btn-dark py-3 px-4 text-uppercase fw-bold"><i class="bi bi-calendar-check me-2"></i>Bilgi ve Randevu Al</a>
+                                <a href="tel:+902620000000" class="btn btn-outline-light py-3 px-4"><i class="bi bi-telephone me-2"></i>+90 (262) 000 00 00</a>
+                                <a href="mailto:info@minikdostum.com" class="btn btn-outline-light py-3 px-4"><i class="bi bi-envelope me-2"></i>info@minikdostum.com</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Bilgi ve Randevu Al End -->
+        <!-- Testimonial Start -->
+        <div class="container-fluid bg-testimonial py-5" style="margin: 45px 0;">
+            <div class="container py-5">
+                <div class="row justify-content-end">
+                    <div class="col-lg-7">
+                        <div class="owl-carousel testimonial-carousel bg-white p-5">
+                            <div class="testimonial-item text-center">
+                                <div class="position-relative mb-4">
+                                    <img class="img-fluid mx-auto" src="img/testimonial-1.jpg" alt="Ayşe Demir">
+                                    <div class="position-absolute top-100 start-50 translate-middle d-flex align-items-center justify-content-center bg-white" style="width: 45px; height: 45px;">
+                                        <i class="bi bi-chat-square-quote text-primary"></i>
+                                    </div>
+                                </div>
+                                <p>Kedimizin mama geçişinde ve tüy bakımında İzmit şubesinden çok ilgili ve açıklayıcı bir destek aldık. Ortam tertemiz ve sakin.</p>
+                                <hr class="w-25 mx-auto">
+                                <h5 class="text-uppercase">Ayşe Demir</h5>
+                                <span>Kedi Sahibi</span>
+                            </div>
+                            <div class="testimonial-item text-center">
+                                <div class="position-relative mb-4">
+                                    <img class="img-fluid mx-auto" src="img/testimonial-2.jpg" alt="Caner Özkan">
+                                    <div class="position-absolute top-100 start-50 translate-middle d-flex align-items-center justify-content-center bg-white" style="width: 45px; height: 45px;">
+                                        <i class="bi bi-chat-square-quote text-primary"></i>
+                                    </div>
+                                </div>
+                                <p>Köpeğimizin banyo ve pati bakım randevularını kolayca planlıyoruz. Hem güler yüzlü ekip hem de düzenli hizmet anlayışı memnun edici.</p>
+                                <hr class="w-25 mx-auto">
+                                <h5 class="text-uppercase">Caner Özkan</h5>
+                                <span>Köpek Sahibi</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Testimonial End -->
+        <!-- Pricing Plan Start -->
+        <div class="container-fluid py-5">
+            <div class="container">
+                <div class="border-start border-5 border-primary ps-5 mb-5" style="max-width: 600px;">
+                    <h6 class="text-primary text-uppercase">Bakım Paketleri</h6>
+                    <h1 class="display-5 text-uppercase mb-0">Dostlarınız İçin Uygun Bakım Seçenekleri</h1>
+                </div>
+                <div class="row g-5">
+                    <div class="col-lg-4">
+                        <div class="bg-light text-center pt-5 mt-lg-5">
+                            <h2 class="text-uppercase">Temel Bakım</h2>
+                            <h6 class="text-body mb-5">Günlük İhtiyaçlar</h6>
+                            <div class="text-center bg-primary p-4 mb-2">
+                                <h1 class="display-4 text-white mb-0">
+                                    <small class="align-top" style="font-size: 22px; line-height: 45px;">₺</small>650<small class="align-bottom" style="font-size: 16px; line-height: 40px;">/ seans</small>
+                                </h1>
+                            </div>
+                            <div class="text-center p-4">
+                                <div class="d-flex align-items-center justify-content-between mb-1">
+                                    <span>Tüy Tarama &amp; Bakım</span>
+                                    <i class="bi bi-check2 fs-4 text-primary"></i>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between mb-1">
+                                    <span>Pati &amp; Kulak Temizliği</span>
+                                    <i class="bi bi-check2 fs-4 text-primary"></i>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between mb-1">
+                                    <span>Beslenme Danışmanlığı</span>
+                                    <i class="bi bi-x fs-4 text-danger"></i>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between mb-1">
+                                    <span>Öncelikli Randevu</span>
+                                    <i class="bi bi-x fs-4 text-danger"></i>
+                                </div>
+                                <a href="contact.html" class="btn btn-primary text-uppercase py-2 px-4 my-3 paket-randevu-btn" data-paket="Temel Bakım (₺650 / seans)">Randevu Al</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="bg-light text-center pt-5">
+                            <h2 class="text-uppercase">Standart Bakım</h2>
+                            <h6 class="text-body mb-5">En Çok Tercih Edilen</h6>
+                            <div class="text-center bg-dark p-4 mb-2">
+                                <h1 class="display-4 text-white mb-0">
+                                    <small class="align-top" style="font-size: 22px; line-height: 45px;">₺</small>850<small class="align-bottom" style="font-size: 16px; line-height: 40px;">/ seans</small>
+                                </h1>
+                            </div>
+                            <div class="text-center p-4">
+                                <div class="d-flex align-items-center justify-content-between mb-1">
+                                    <span>Tüy Tarama &amp; Bakım</span>
+                                    <i class="bi bi-check2 fs-4 text-primary"></i>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between mb-1">
+                                    <span>Pati &amp; Kulak Temizliği</span>
+                                    <i class="bi bi-check2 fs-4 text-primary"></i>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between mb-1">
+                                    <span>Beslenme Danışmanlığı</span>
+                                    <i class="bi bi-check2 fs-4 text-primary"></i>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between mb-1">
+                                    <span>Öncelikli Randevu</span>
+                                    <i class="bi bi-x fs-4 text-danger"></i>
+                                </div>
+                                <a href="contact.html" class="btn btn-primary text-uppercase py-2 px-4 my-3 paket-randevu-btn" data-paket="Standart Bakım (₺850 / seans)">Randevu Al</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="bg-light text-center pt-5 mt-lg-5">
+                            <h2 class="text-uppercase">Kapsamlı Bakım</h2>
+                            <h6 class="text-body mb-5">Tam Destek Paketi</h6>
+                            <div class="text-center bg-primary p-4 mb-2">
+                                <h1 class="display-4 text-white mb-0">
+                                    <small class="align-top" style="font-size: 22px; line-height: 45px;">₺</small>1.150<small class="align-bottom" style="font-size: 16px; line-height: 40px;">/ seans</small>
+                                </h1>
+                            </div>
+                            <div class="text-center p-4">
+                                <div class="d-flex align-items-center justify-content-between mb-1">
+                                    <span>Tüy Tarama &amp; Bakım</span>
+                                    <i class="bi bi-check2 fs-4 text-primary"></i>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between mb-1">
+                                    <span>Pati &amp; Kulak Temizliği</span>
+                                    <i class="bi bi-check2 fs-4 text-primary"></i>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between mb-1">
+                                    <span>Beslenme Danışmanlığı</span>
+                                    <i class="bi bi-check2 fs-4 text-primary"></i>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between mb-1">
+                                    <span>Öncelikli Randevu</span>
+                                    <i class="bi bi-check2 fs-4 text-primary"></i>
+                                </div>
+                                <a href="contact.html" class="btn btn-primary text-uppercase py-2 px-4 my-3 paket-randevu-btn" data-paket="Kapsamlı Bakım (₺1.150 / seans)">Randevu Al</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Pricing Plan End -->
+    </main>
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-light mt-5 py-5">
+        <div class="container pt-5">
+            <div class="row g-5">
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="text-uppercase border-start border-5 border-primary ps-3 mb-4">İletişim Bilgileri</h5>
+                    <p class="mb-4">MinikDostum Pet &amp; Bakım olarak evcil dostlarınız için buradayız.</p>
+                    <p class="mb-2"><i class="bi bi-geo-alt text-primary me-2"></i>Yenişehir Mah. Demokrasi Cad. No: 42, İzmit / Kocaeli</p>
+                    <p class="mb-2"><i class="bi bi-envelope-open text-primary me-2"></i>info@minikdostum.com</p>
+                    <p class="mb-0"><i class="bi bi-telephone text-primary me-2"></i>+90 (262) 000 00 00</p>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="text-uppercase border-start border-5 border-primary ps-3 mb-4">Hızlı Bağlantılar</h5>
+                    <div class="d-flex flex-column">
+                        <a class="text-body mb-2" href="index.html"><i class="bi bi-arrow-right text-primary me-2"></i>Ana Sayfa</a>
+                        <a class="text-body mb-2" href="about.html"><i class="bi bi-arrow-right text-primary me-2"></i>Hakkımızda</a>
+                        <a class="text-body mb-2" href="about.html#misyon-vizyon"><i class="bi bi-arrow-right text-primary me-2"></i>Misyon-Vizyon</a>
+                        <a class="text-body mb-2" href="service.html"><i class="bi bi-arrow-right text-primary me-2"></i>Hizmetler</a>
+                        <a class="text-body mb-2" href="product.html"><i class="bi bi-arrow-right text-primary me-2"></i>Ürünler</a>
+                        <a class="text-body mb-2" href="istatistik.html"><i class="bi bi-arrow-right text-primary me-2"></i>Sayılarla MinikDostum</a>
+                        <a class="text-body mb-2" href="contact.html"><i class="bi bi-arrow-right text-primary me-2"></i>İletişim</a>
+                        <a class="text-body mb-2" href="sepet.html"><i class="bi bi-arrow-right text-primary me-2"></i>Sepetim</a>
+                        <a class="text-body" href="admin.html"><i class="bi bi-arrow-right text-primary me-2"></i>Admin Paneli</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <h5 class="text-uppercase border-start border-5 border-primary ps-3 mb-4">Sosyal Medya</h5>
+                    <div class="d-flex flex-column gap-3 mb-4">
+                        <a href="https://instagram.com/minikdostum" target="_blank" rel="noopener noreferrer" class="footer-sosyal-link">
+                            <i class="bi bi-instagram"></i>
+                            <span>instagram.com/minikdostum</span>
+                        </a>
+                        <a href="https://twitter.com/minikdostum" target="_blank" rel="noopener noreferrer" class="footer-sosyal-link">
+                            <i class="bi bi-twitter"></i>
+                            <span>twitter.com/minikdostum</span>
+                        </a>
+                        <a href="https://facebook.com/minikdostum" target="_blank" rel="noopener noreferrer" class="footer-sosyal-link">
+                            <i class="bi bi-facebook"></i>
+                            <span>facebook.com/minikdostum</span>
+                        </a>
+                        <a href="https://youtube.com/@minikdostum" target="_blank" rel="noopener noreferrer" class="footer-sosyal-link">
+                            <i class="bi bi-youtube"></i>
+                            <span>youtube.com/@minikdostum</span>
+                        </a>
+                    </div>
+                    <p class="mb-1 small"><strong>Tasarımcı:</strong> Zeynep Umutlu</p>
+                    <p class="mb-0 small text-muted">Hazır HTML şablon üzerine MinikDostum için düzenlenmiştir.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid bg-dark text-white-50 py-4">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-md-6 text-center text-md-start"><p class="mb-md-0">&copy; <a class="text-white" href="index.html">MinikDostum</a>. Tüm Hakları Saklıdır.</p></div>
+                <div class="col-md-6 text-center text-md-end"><p class="mb-0">Tasarım: <span class="text-white">Zeynep Umutlu</span> | Şablon: <a class="text-white" href="https://htmlcodex.com">HTML Codex</a></p></div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-primary py-3 fs-4 back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const sayacEl = document.getElementById("navbarSepetAdet");
+            if (sayacEl) {
+                try {
+                    const sepet = JSON.parse(localStorage.getItem("md_sepet") || "[]");
+                    const toplam = Array.isArray(sepet) ? sepet.reduce((t, i) => t + (parseInt(i.adet, 10) || 0), 0) : 0;
+                    sayacEl.textContent = toplam;
+                } catch (e) { }
+            }
+
+            document.querySelectorAll(".paket-randevu-btn").forEach(function (btn) {
+                btn.addEventListener("click", function () {
+                    const paket = this.getAttribute("data-paket") || "";
+                    if (paket) {
+                        sessionStorage.setItem("md_secili_paket", paket);
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

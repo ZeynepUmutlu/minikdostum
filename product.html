@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="utf-8">
+    <title>MinikDostum - Ürünlerimiz</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="MinikDostum, Pet Shop, İzmit Kocaeli, Ürünler, Mama, Balık Yemi, Aksesuar" name="keywords">
+    <meta content="MinikDostum Pet &amp; Bakım seçkin mama, balık yemi, aksesuar ve bakım ürünleri" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&family=Roboto:wght@700&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="lib/flaticon/font/flaticon.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+
+    <style>
+        .skip-link {
+            position: absolute;
+            left: -9999px;
+            top: 0;
+            background: #7ab730;
+            color: #ffffff;
+            padding: 8px 14px;
+            z-index: 10000;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+            .skip-link:focus {
+                left: 12px;
+                top: 12px;
+            }
+
+        .footer-sosyal-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: #495057;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+            .footer-sosyal-link:hover {
+                color: #7ab730;
+            }
+
+            .footer-sosyal-link i {
+                width: 34px;
+                height: 34px;
+                border: 1px solid #7ab730;
+                background: #ffffff;
+                color: #7ab730;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 1rem;
+                transition: all 0.2s ease;
+            }
+
+            .footer-sosyal-link:hover i {
+                background: #7ab730;
+                color: #ffffff;
+            }
+    </style>
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Ana içeriğe geç</a>
+
+    <!-- Topbar Start -->
+    <div class="container-fluid border-bottom d-none d-lg-block">
+        <div class="row gx-0">
+            <div class="col-lg-4 text-center py-2">
+                <div class="d-inline-flex align-items-center">
+                    <i class="bi bi-geo-alt fs-1 text-primary me-3"></i>
+                    <div class="text-start">
+                        <h6 class="text-uppercase mb-1">Adresimiz</h6>
+                        <span>Yenişehir Mah. Demokrasi Cad. No: 42, İzmit / Kocaeli</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 text-center border-start border-end py-2">
+                <div class="d-inline-flex align-items-center">
+                    <i class="bi bi-envelope-open fs-1 text-primary me-3"></i>
+                    <div class="text-start">
+                        <h6 class="text-uppercase mb-1">E-Posta</h6>
+                        <span>info@minikdostum.com</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 text-center py-2">
+                <div class="d-inline-flex align-items-center">
+                    <i class="bi bi-phone-vibrate fs-1 text-primary me-3"></i>
+                    <div class="text-start">
+                        <h6 class="text-uppercase mb-1">İletişim</h6>
+                        <span>+90 (262) 000 00 00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light shadow-sm py-3 py-lg-0 px-3 px-lg-0 mb-5">
+        <a href="index.html" class="navbar-brand ms-lg-5">
+            <h1 class="m-0 text-uppercase text-dark"><i class="bi bi-shop fs-1 text-primary me-3"></i>MinikDostum</h1>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Menüyü Aç/Kapat">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto py-0 align-items-lg-center">
+                <a href="index.html" class="nav-item nav-link">Ana Sayfa</a>
+
+                <div class="nav-item dropdown">
+                    <a href="about.html" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Hakkımızda</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="about.html" class="dropdown-item">Hakkımızda Sayfası</a>
+                        <a href="about.html#misyon-vizyon" class="dropdown-item">Misyon-Vizyon</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="product.html" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">Ürünlerimiz</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="product.html" class="dropdown-item">Tüm Ürünler (Seçim Yapın)</a>
+                        <a href="product.html?kategori=mama" class="dropdown-item">Mamalarımız</a>
+                        <a href="product.html?kategori=balik" class="dropdown-item">Balıklarımız İçin</a>
+                        <a href="product.html?kategori=ekipman" class="dropdown-item">Ekipman &amp; Bakım</a>
+                        <a href="index.html#askida-mama" class="dropdown-item">Askıda Mama</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="service.html" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Birimlerimiz</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="detail.html?id=konaklama-destegi" class="dropdown-item">Konaklama Desteği</a>
+                        <a href="detail.html?id=beslenme-danismanligi" class="dropdown-item">Beslenme Danışmanlığı</a>
+                        <a href="detail.html?id=pet-kuafor-bakim" class="dropdown-item">Pet Kuaför &amp; Bakım</a>
+                        <a href="detail.html?id=gunluk-bakim" class="dropdown-item">Günlük Bakım</a>
+                        <a href="detail.html?id=egzersiz-oyun-destegi" class="dropdown-item">Egzersiz &amp; Oyun Desteği</a>
+                        <a href="detail.html?id=saglik-koruyucu-bakim" class="dropdown-item">Sağlık &amp; Koruyucu Bakım</a>
+                        <div class="dropdown-divider"></div>
+                        <a href="service.html" class="dropdown-item fw-bold">Tüm Hizmetler</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Sayfalar</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="price.html" class="dropdown-item">Paketler</a>
+                        <a href="team.html" class="dropdown-item">Ekibimiz</a>
+                        <a href="testimonial.html" class="dropdown-item">Yorumlar</a>
+                        <a href="blog.html" class="dropdown-item">Duyurular</a>
+                        <a href="istatistik.html" class="dropdown-item">Sayılarla MinikDostum</a>
+                        <a href="sepet.html" class="dropdown-item">Sepetim</a>
+                    </div>
+                </div>
+
+                <a href="sepet.html" class="btn btn-outline-primary text-uppercase fw-bold px-3 py-2 my-2 my-lg-0 ms-lg-3 d-inline-flex align-items-center gap-2">
+                    <i class="bi bi-cart3"></i>
+                    <span>Sepetim</span>
+                    <span class="badge bg-primary text-white rounded-pill" id="navbarSepetAdet">0</span>
+                </a>
+
+                <a href="contact.html" class="nav-item nav-link nav-contact bg-primary text-white px-5 ms-lg-3">İletişim <i class="bi bi-arrow-right"></i></a>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <main id="main-content">
+        <!-- Products Start -->
+        <div id="urun-listesi" class="container-fluid py-5">
+            <div class="container">
+                <div class="d-flex flex-wrap justify-content-between align-items-end mb-4 gap-3">
+                    <div class="border-start border-5 border-primary ps-5" style="max-width: 650px;">
+                        <h6 class="text-primary text-uppercase" id="kategoriEtiket">Ürünler</h6>
+                        <h1 class="display-5 text-uppercase mb-0" id="kategoriBaslik">Her Dost İçin Geniş Ürün Seçkisi</h1>
+                    </div>
+                    <p class="text-muted mb-0" id="kategoriAciklama">İhtiyacınıza uygun kategoriyi seçerek ürünleri inceleyebilir ve detaylarını açabilirsiniz.</p>
+                </div>
+
+                <!-- Kategori Seçim Butonları -->
+                <div class="d-flex flex-wrap gap-2 mb-4" id="kategoriFiltreGrubu">
+                    <button type="button" class="btn btn-primary py-2 px-4 text-uppercase fw-bold kategori-btn" data-kategori="all">
+                        Tüm Ürünler
+                    </button>
+                    <button type="button" class="btn btn-outline-primary py-2 px-4 text-uppercase fw-bold kategori-btn" data-kategori="mama">
+                        Mamalarımız
+                    </button>
+                    <button type="button" class="btn btn-outline-primary py-2 px-4 text-uppercase fw-bold kategori-btn" data-kategori="balik">
+                        Balıklarımız İçin
+                    </button>
+                    <button type="button" class="btn btn-outline-primary py-2 px-4 text-uppercase fw-bold kategori-btn" data-kategori="ekipman">
+                        Ekipman &amp; Bakım
+                    </button>
+                </div>
+
+                <div id="urunSepetBildirim" class="alert alert-success d-none mb-4" role="status">
+                    <span id="urunSepetBildirimMetin">Ürün sepete eklendi.</span>
+                    <a href="sepet.html" class="alert-link ms-2">Sepete Git</a>
+                </div>
+
+                <!-- Seçilebilir Ürün Grid Listesi -->
+                <div class="row g-4" id="urunGrid">
+                    <div class="col-sm-6 col-lg-3 urun-kart" data-kategori="mama" data-ad="Kuzu Etli Köpek Maması" data-fiyat="₺1.250" data-gorsel="img/kuzu-etli-mama.jpg.jpeg">
+                        <div class="product-item position-relative bg-light d-flex flex-column text-center p-3 h-100">
+                            <img class="img-fluid mb-4 mx-auto" src="img/kuzu-etli-mama.jpg.jpeg" alt="Kuzu Etli Köpek Maması" style="height:200px;object-fit:contain;">
+                            <span class="small text-uppercase text-muted mb-1">Mama</span>
+                            <h6 class="text-uppercase mb-1">Kuzu Etli Köpek Maması</h6>
+                            <p class="small text-muted mb-2">10 kg</p>
+                            <h5 class="text-primary mb-0">₺1.250</h5>
+                            <div class="btn-action d-flex justify-content-center">
+                                <button type="button" class="btn btn-primary py-2 px-3 sepete-hizli-ekle" title="Sepete Ekle"><i class="bi bi-cart"></i></button>
+                                <a class="btn btn-primary py-2 px-3" href="detail.html?id=kuzu-etli-mama" title="Detayı İncele"><i class="bi bi-eye"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-3 urun-kart" data-kategori="mama" data-ad="Somonlu Kedi Maması" data-fiyat="₺980" data-gorsel="img/somonlu-kedi-mamasi.jpg.jpeg">
+                        <div class="product-item position-relative bg-light d-flex flex-column text-center p-3 h-100">
+                            <img class="img-fluid mb-4 mx-auto" src="img/somonlu-kedi-mamasi.jpg.jpeg" alt="Somonlu Kedi Maması" style="height:200px;object-fit:contain;">
+                            <span class="small text-uppercase text-muted mb-1">Mama</span>
+                            <h6 class="text-uppercase mb-1">Somonlu Kedi Maması</h6>
+                            <p class="small text-muted mb-2">5 kg</p>
+                            <h5 class="text-primary mb-0">₺980</h5>
+                            <div class="btn-action d-flex justify-content-center">
+                                <button type="button" class="btn btn-primary py-2 px-3 sepete-hizli-ekle" title="Sepete Ekle"><i class="bi bi-cart"></i></button>
+                                <a class="btn btn-primary py-2 px-3" href="detail.html?id=somonlu-kedi-mamasi" title="Detayı İncele"><i class="bi bi-eye"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-3 urun-kart" data-kategori="mama" data-ad="Doğal Ödül Bisküvisi" data-fiyat="₺340" data-gorsel="img/odul-biskuvisi.jpg.jpeg">
+                        <div class="product-item position-relative bg-light d-flex flex-column text-center p-3 h-100">
+                            <img class="img-fluid mb-4 mx-auto" src="img/odul-biskuvisi.jpg.jpeg" alt="Doğal Ödül Bisküvisi" style="height:200px;object-fit:contain;">
+                            <span class="small text-uppercase text-muted mb-1">Mama &amp; Ödül</span>
+                            <h6 class="text-uppercase">Doğal Ödül Bisküvisi</h6>
+                            <h5 class="text-primary mb-0">₺340</h5>
+                            <div class="btn-action d-flex justify-content-center">
+                                <button type="button" class="btn btn-primary py-2 px-3 sepete-hizli-ekle" title="Sepete Ekle"><i class="bi bi-cart"></i></button>
+                                <a class="btn btn-primary py-2 px-3" href="detail.html?id=odul-biskuvisi" title="Detayı İncele"><i class="bi bi-eye"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-3 urun-kart" data-kategori="mama" data-ad="Yavru Dostu Kuru Mama" data-fiyat="₺890" data-gorsel="img/yavru-kuru-mama.jpg.jpeg">
+                        <div class="product-item position-relative bg-light d-flex flex-column text-center p-3 h-100">
+                            <img class="img-fluid mb-4 mx-auto" src="img/yavru-kuru-mama.jpg.jpeg" alt="Yavru Dostu Kuru Mama" style="height:200px;object-fit:contain;">
+                            <span class="small text-uppercase text-muted mb-1">Mama</span>
+                            <h6 class="text-uppercase mb-1">Yavru Dostu Kuru Mama</h6>
+                            <p class="small text-muted mb-2">300 g</p>
+                            <h5 class="text-primary mb-0">₺890</h5>
+                            <div class="btn-action d-flex justify-content-center">
+                                <button type="button" class="btn btn-primary py-2 px-3 sepete-hizli-ekle" title="Sepete Ekle"><i class="bi bi-cart"></i></button>
+                                <a class="btn btn-primary py-2 px-3" href="detail.html?id=yavru-kuru-mama" title="Detayı İncele"><i class="bi bi-eye"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-3 urun-kart" data-kategori="balik" data-ad="Pul &amp; Granül Balık Yemi" data-fiyat="₺290" data-gorsel="img/balik-yemi.jpg.jpeg">
+                        <div class="product-item position-relative bg-light d-flex flex-column text-center p-3 h-100">
+                            <img class="img-fluid mb-4 mx-auto" src="img/balik-yemi.jpg.jpeg" alt="Pul ve Granül Balık Yemi" style="height:200px;object-fit:contain;">
+                            <span class="small text-uppercase text-muted mb-1">Balık Yemi</span>
+                            <h6 class="text-uppercase">Pul &amp; Granül Balık Yemi</h6>
+                            <h5 class="text-primary mb-0">₺290</h5>
+                            <div class="btn-action d-flex justify-content-center">
+                                <button type="button" class="btn btn-primary py-2 px-3 sepete-hizli-ekle" title="Sepete Ekle"><i class="bi bi-cart"></i></button>
+                                <a class="btn btn-primary py-2 px-3" href="detail.html?id=balik-yemi" title="Detayı İncele"><i class="bi bi-eye"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-3 urun-kart" data-kategori="balik" data-ad="Cam Fanus &amp; Su Seti" data-fiyat="₺740" data-gorsel="img/cam-fanus-seti.jpg.jpeg">
+                        <div class="product-item position-relative bg-light d-flex flex-column text-center p-3 h-100">
+                            <img class="img-fluid mb-4 mx-auto" src="img/cam-fanus-seti.jpg.jpeg" alt="Cam Fanus ve Su Seti" style="height:200px;object-fit:contain;">
+                            <span class="small text-uppercase text-muted mb-1">Akvaryum &amp; Balık</span>
+                            <h6 class="text-uppercase">Cam Fanus &amp; Su Seti</h6>
+                            <h5 class="text-primary mb-0">₺740</h5>
+                            <div class="btn-action d-flex justify-content-center">
+                                <button type="button" class="btn btn-primary py-2 px-3 sepete-hizli-ekle" title="Sepete Ekle"><i class="bi bi-cart"></i></button>
+                                <a class="btn btn-primary py-2 px-3" href="detail.html?id=cam-fanus-seti" title="Detayı İncele"><i class="bi bi-eye"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-3 urun-kart" data-kategori="ekipman" data-ad="Topaklanan Kedi Kumu" data-fiyat="₺460" data-gorsel="img/dogal-kedi-kumu.jpg.jpeg">
+                        <div class="product-item position-relative bg-light d-flex flex-column text-center p-3 h-100">
+                            <img class="img-fluid mb-4 mx-auto" src="img/dogal-kedi-kumu.jpg.jpeg" alt="Topaklanan Kedi Kumu" style="height:200px;object-fit:contain;">
+                            <span class="small text-uppercase text-muted mb-1">Ekipman &amp; Bakım</span>
+                            <h6 class="text-uppercase">Topaklanan Kedi Kumu</h6>
+                            <h5 class="text-primary mb-0">₺460</h5>
+                            <div class="btn-action d-flex justify-content-center">
+                                <button type="button" class="btn btn-primary py-2 px-3 sepete-hizli-ekle" title="Sepete Ekle"><i class="bi bi-cart"></i></button>
+                                <a class="btn btn-primary py-2 px-3" href="detail.html?id=dogal-kedi-kumu" title="Detayı İncele"><i class="bi bi-eye"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-3 urun-kart" data-kategori="ekipman" data-ad="Kuş Kafesi &amp; Tünek Seti" data-fiyat="₺1.420" data-gorsel="img/kus-kafesi-seti.jpg.jpeg">
+                        <div class="product-item position-relative bg-light d-flex flex-column text-center p-3 h-100">
+                            <img class="img-fluid mb-4 mx-auto" src="img/kus-kafesi-seti.jpg.jpeg" alt="Kuş Kafesi ve Tünek Seti" style="height:200px;object-fit:contain;">
+                            <span class="small text-uppercase text-muted mb-1">Ekipman &amp; Bakım</span>
+                            <h6 class="text-uppercase">Kuş Kafesi &amp; Tünek Seti</h6>
+                            <h5 class="text-primary mb-0">₺1.420</h5>
+                            <div class="btn-action d-flex justify-content-center">
+                                <button type="button" class="btn btn-primary py-2 px-3 sepete-hizli-ekle" title="Sepete Ekle"><i class="bi bi-cart"></i></button>
+                                <a class="btn btn-primary py-2 px-3" href="detail.html?id=kus-kafesi-seti" title="Detayı İncele"><i class="bi bi-eye"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-3 urun-kart" data-kategori="ekipman" data-ad="Akıllı Mama Kabı" data-fiyat="₺1.690" data-gorsel="img/akilli-mama-kabi.jpg.jpeg">
+                        <div class="product-item position-relative bg-light d-flex flex-column text-center p-3 h-100">
+                            <img class="img-fluid mb-4 mx-auto" src="img/akilli-mama-kabi.jpg.jpeg" alt="Akıllı Mama Kabı" style="height:200px;object-fit:contain;">
+                            <span class="small text-uppercase text-muted mb-1">Ekipman &amp; Bakım</span>
+                            <h6 class="text-uppercase">Akıllı Mama Kabı</h6>
+                            <h5 class="text-primary mb-0">₺1.690</h5>
+                            <div class="btn-action d-flex justify-content-center">
+                                <button type="button" class="btn btn-primary py-2 px-3 sepete-hizli-ekle" title="Sepete Ekle"><i class="bi bi-cart"></i></button>
+                                <a class="btn btn-primary py-2 px-3" href="detail.html?id=akilli-mama-kabi" title="Detayı İncele"><i class="bi bi-eye"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-3 urun-kart" data-kategori="ekipman" data-ad="Tüy Bakım Şampuanı" data-fiyat="₺490" data-gorsel="img/vip-kuafor-bakimi.jpg.jpeg">
+                        <div class="product-item position-relative bg-light d-flex flex-column text-center p-3 h-100">
+                            <img class="img-fluid mb-4 mx-auto" src="img/vip-kuafor-bakimi.jpg.jpeg" alt="Tüy Bakım Şampuanı" style="height:200px;object-fit:contain;">
+                            <span class="small text-uppercase text-muted mb-1">Ekipman &amp; Bakım</span>
+                            <h6 class="text-uppercase">Tüy Bakım Şampuanı</h6>
+                            <h5 class="text-primary mb-0">₺490</h5>
+                            <div class="btn-action d-flex justify-content-center">
+                                <button type="button" class="btn btn-primary py-2 px-3 sepete-hizli-ekle" title="Sepete Ekle"><i class="bi bi-cart"></i></button>
+                                <a class="btn btn-primary py-2 px-3" href="detail.html?id=vip-kuafor-bakimi" title="Detayı İncele"><i class="bi bi-eye"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-3 urun-kart" data-kategori="ekipman" data-ad="Gezdirme Tasması Seti" data-fiyat="₺560" data-gorsel="img/gezdirme-tasmasi.jpg.jpeg">
+                        <div class="product-item position-relative bg-light d-flex flex-column text-center p-3 h-100">
+                            <img class="img-fluid mb-4 mx-auto" src="img/gezdirme-tasmasi.jpg.jpeg" alt="Gezdirme Tasması Seti" style="height:200px;object-fit:contain;">
+                            <span class="small text-uppercase text-muted mb-1">Ekipman &amp; Bakım</span>
+                            <h6 class="text-uppercase">Gezdirme Tasması Seti</h6>
+                            <h5 class="text-primary mb-0">₺560</h5>
+                            <div class="btn-action d-flex justify-content-center">
+                                <button type="button" class="btn btn-primary py-2 px-3 sepete-hizli-ekle" title="Sepete Ekle"><i class="bi bi-cart"></i></button>
+                                <a class="btn btn-primary py-2 px-3" href="detail.html?id=gezdirme-tasmasi" title="Detayı İncele"><i class="bi bi-eye"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-3 urun-kart" data-kategori="ekipman" data-ad="Pati &amp; Bakım Kiti" data-fiyat="₺420" data-gorsel="img/pati-bakim-kiti.jpg.jpeg">
+                        <div class="product-item position-relative bg-light d-flex flex-column text-center p-3 h-100">
+                            <img class="img-fluid mb-4 mx-auto" src="img/pati-bakim-kiti.jpg.jpeg" alt="Pati ve Bakım Kiti" style="height:200px;object-fit:contain;">
+                            <span class="small text-uppercase text-muted mb-1">Ekipman &amp; Bakım</span>
+                            <h6 class="text-uppercase">Pati &amp; Bakım Kiti</h6>
+                            <h5 class="text-primary mb-0">₺420</h5>
+                            <div class="btn-action d-flex justify-content-center">
+                                <button type="button" class="btn btn-primary py-2 px-3 sepete-hizli-ekle" title="Sepete Ekle"><i class="bi bi-cart"></i></button>
+                                <a class="btn btn-primary py-2 px-3" href="detail.html?id=saglik-danisma" title="Detayı İncele"><i class="bi bi-eye"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Products End -->
+        <!-- Offer Start -->
+        <div class="container-fluid bg-offer my-5 py-5">
+            <div class="container py-5">
+                <div class="row gx-5 justify-content-start">
+                    <div class="col-lg-7">
+                        <div class="border-start border-5 border-dark ps-5 mb-5">
+                            <h6 class="text-dark text-uppercase">Özel Kampanya</h6>
+                            <h1 class="display-5 text-uppercase text-white mb-0">İlk Mama ve Bakım Alışverişinizde Özel İndirim</h1>
+                        </div>
+                        <p class="text-white mb-4">MinikDostum İzmit şubemize özel seçili kuru mamalar, bakım setleri ve günlük aksesuarlarda avantajlı tanışma fiyatlarından yararlanabilirsiniz.</p>
+                        <a href="contact.html" class="btn btn-light py-md-3 px-md-5 me-3">Bilgi Al</a>
+                        <a href="blog.html" class="btn btn-outline-light py-md-3 px-md-5">Duyuruları Gör</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Offer End -->
+        <!-- Pricing Plan Start -->
+        <div class="container-fluid py-5">
+            <div class="container">
+                <div class="border-start border-5 border-primary ps-5 mb-5" style="max-width: 600px;">
+                    <h6 class="text-primary text-uppercase">Aylık Paketler</h6>
+                    <h1 class="display-5 text-uppercase mb-0">Dostlarınız İçin Düzenli Ürün ve Bakım Paketleri</h1>
+                </div>
+                <div class="row g-5">
+                    <div class="col-lg-4">
+                        <div class="bg-light text-center pt-5 mt-lg-5">
+                            <h2 class="text-uppercase">Temel Paket</h2>
+                            <h6 class="text-body mb-5">Başlangıç Seçeneği</h6>
+                            <div class="text-center bg-primary p-4 mb-2">
+                                <h1 class="display-4 text-white mb-0">
+                                    <small class="align-top" style="font-size: 22px; line-height: 45px;">₺</small>650<small class="align-bottom" style="font-size: 16px; line-height: 40px;">/ ay</small>
+                                </h1>
+                            </div>
+                            <div class="text-center p-4">
+                                <div class="d-flex align-items-center justify-content-between mb-1">
+                                    <span>Aylık Mama Desteği</span>
+                                    <i class="bi bi-check2 fs-4 text-primary"></i>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between mb-1">
+                                    <span>Temel Pati &amp; Tüy Bakımı</span>
+                                    <i class="bi bi-check2 fs-4 text-primary"></i>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between mb-1">
+                                    <span>Beslenme Danışmanlığı</span>
+                                    <i class="bi bi-x fs-4 text-danger"></i>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between mb-1">
+                                    <span>Öncelikli Kuaför Randevusu</span>
+                                    <i class="bi bi-x fs-4 text-danger"></i>
+                                </div>
+                                <a href="contact.html" class="btn btn-primary text-uppercase py-2 px-4 my-3">Bilgi Al</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="bg-light text-center pt-5">
+                            <h2 class="text-uppercase">Standart Paket</h2>
+                            <h6 class="text-body mb-5">En Çok Tercih Edilen</h6>
+                            <div class="text-center bg-dark p-4 mb-2">
+                                <h1 class="display-4 text-white mb-0">
+                                    <small class="align-top" style="font-size: 22px; line-height: 45px;">₺</small>850<small class="align-bottom" style="font-size: 16px; line-height: 40px;">/ ay</small>
+                                </h1>
+                            </div>
+                            <div class="text-center p-4">
+                                <div class="d-flex align-items-center justify-content-between mb-1">
+                                    <span>Aylık Mama Desteği</span>
+                                    <i class="bi bi-check2 fs-4 text-primary"></i>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between mb-1">
+                                    <span>Temel Pati &amp; Tüy Bakımı</span>
+                                    <i class="bi bi-check2 fs-4 text-primary"></i>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between mb-1">
+                                    <span>Beslenme Danışmanlığı</span>
+                                    <i class="bi bi-check2 fs-4 text-primary"></i>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between mb-1">
+                                    <span>Öncelikli Kuaför Randevusu</span>
+                                    <i class="bi bi-x fs-4 text-danger"></i>
+                                </div>
+                                <a href="contact.html" class="btn btn-primary text-uppercase py-2 px-4 my-3">Bilgi Al</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="bg-light text-center pt-5 mt-lg-5">
+                            <h2 class="text-uppercase">Kapsamlı Paket</h2>
+                            <h6 class="text-body mb-5">Tam Bakım &amp; Ürün</h6>
+                            <div class="text-center bg-primary p-4 mb-2">
+                                <h1 class="display-4 text-white mb-0">
+                                    <small class="align-top" style="font-size: 22px; line-height: 45px;">₺</small>1.150<small class="align-bottom" style="font-size: 16px; line-height: 40px;">/ ay</small>
+                                </h1>
+                            </div>
+                            <div class="text-center p-4">
+                                <div class="d-flex align-items-center justify-content-between mb-1">
+                                    <span>Aylık Mama Desteği</span>
+                                    <i class="bi bi-check2 fs-4 text-primary"></i>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between mb-1">
+                                    <span>Temel Pati &amp; Tüy Bakımı</span>
+                                    <i class="bi bi-check2 fs-4 text-primary"></i>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between mb-1">
+                                    <span>Beslenme Danışmanlığı</span>
+                                    <i class="bi bi-check2 fs-4 text-primary"></i>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between mb-1">
+                                    <span>Öncelikli Kuaför Randevusu</span>
+                                    <i class="bi bi-check2 fs-4 text-primary"></i>
+                                </div>
+                                <a href="contact.html" class="btn btn-primary text-uppercase py-2 px-4 my-3">Bilgi Al</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Pricing Plan End -->
+    </main>
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-light mt-5 py-5">
+        <div class="container pt-5">
+            <div class="row g-5">
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="text-uppercase border-start border-5 border-primary ps-3 mb-4">İletişim Bilgileri</h5>
+                    <p class="mb-4">MinikDostum Pet &amp; Bakım olarak evcil dostlarınız için buradayız.</p>
+                    <p class="mb-2"><i class="bi bi-geo-alt text-primary me-2"></i>Yenişehir Mah. Demokrasi Cad. No: 42, İzmit / Kocaeli</p>
+                    <p class="mb-2"><i class="bi bi-envelope-open text-primary me-2"></i>info@minikdostum.com</p>
+                    <p class="mb-0"><i class="bi bi-telephone text-primary me-2"></i>+90 (262) 000 00 00</p>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="text-uppercase border-start border-5 border-primary ps-3 mb-4">Hızlı Bağlantılar</h5>
+                    <div class="d-flex flex-column">
+                        <a class="text-body mb-2" href="index.html"><i class="bi bi-arrow-right text-primary me-2"></i>Ana Sayfa</a>
+                        <a class="text-body mb-2" href="about.html"><i class="bi bi-arrow-right text-primary me-2"></i>Hakkımızda</a>
+                        <a class="text-body mb-2" href="about.html#misyon-vizyon"><i class="bi bi-arrow-right text-primary me-2"></i>Misyon-Vizyon</a>
+                        <a class="text-body mb-2" href="service.html"><i class="bi bi-arrow-right text-primary me-2"></i>Hizmetler</a>
+                        <a class="text-body mb-2" href="product.html"><i class="bi bi-arrow-right text-primary me-2"></i>Ürünler</a>
+                        <a class="text-body mb-2" href="istatistik.html"><i class="bi bi-arrow-right text-primary me-2"></i>Sayılarla MinikDostum</a>
+                        <a class="text-body mb-2" href="contact.html"><i class="bi bi-arrow-right text-primary me-2"></i>İletişim</a>
+                        <a class="text-body mb-2" href="sepet.html"><i class="bi bi-arrow-right text-primary me-2"></i>Sepetim</a>
+                        <a class="text-body" href="admin.html"><i class="bi bi-arrow-right text-primary me-2"></i>Admin Paneli</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <h5 class="text-uppercase border-start border-5 border-primary ps-3 mb-4">Sosyal Medya</h5>
+                    <div class="d-flex flex-column gap-3 mb-4">
+                        <a href="https://instagram.com/minikdostum" target="_blank" rel="noopener noreferrer" class="footer-sosyal-link">
+                            <i class="bi bi-instagram"></i>
+                            <span>instagram.com/minikdostum</span>
+                        </a>
+                        <a href="https://twitter.com/minikdostum" target="_blank" rel="noopener noreferrer" class="footer-sosyal-link">
+                            <i class="bi bi-twitter"></i>
+                            <span>twitter.com/minikdostum</span>
+                        </a>
+                        <a href="https://facebook.com/minikdostum" target="_blank" rel="noopener noreferrer" class="footer-sosyal-link">
+                            <i class="bi bi-facebook"></i>
+                            <span>facebook.com/minikdostum</span>
+                        </a>
+                        <a href="https://youtube.com/@minikdostum" target="_blank" rel="noopener noreferrer" class="footer-sosyal-link">
+                            <i class="bi bi-youtube"></i>
+                            <span>youtube.com/@minikdostum</span>
+                        </a>
+                    </div>
+                    <p class="mb-1 small"><strong>Tasarımcı:</strong> Zeynep Umutlu</p>
+                    <p class="mb-0 small text-muted">Hazır HTML şablon üzerine MinikDostum için düzenlenmiştir.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid bg-dark text-white-50 py-4">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-md-6 text-center text-md-start"><p class="mb-md-0">&copy; <a class="text-white" href="index.html">MinikDostum</a>. Tüm Hakları Saklıdır.</p></div>
+                <div class="col-md-6 text-center text-md-end"><p class="mb-0">Tasarım: <span class="text-white">Zeynep Umutlu</span> | Şablon: <a class="text-white" href="https://htmlcodex.com">HTML Codex</a></p></div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-primary py-3 fs-4 back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    <script>
+        (function () {
+            const STORAGE_KEY = "md_sepet";
+            const URUN_KEY = "md_urunler";
+            const kategoriBilgileri = {
+                all: {
+                    etiket: "Ürünler",
+                    baslik: "Her Dost İçin Geniş Ürün Seçkisi",
+                    aciklama: "Mamalar, balık ürünleri ve bakım ekipmanları arasından seçim yapabilirsiniz."
+                },
+                mama: {
+                    etiket: "Mamalarımız",
+                    baslik: "Kedi, Köpek ve Ödül Mamaları",
+                    aciklama: "Dostunuzun yaşına ve beslenme ihtiyacına uygun mama seçeneklerinden dilediğinizi seçin."
+                },
+                balik: {
+                    etiket: "Balıklarımız İçin",
+                    baslik: "Akvaryum ve Balık Beslenme Ürünleri",
+                    aciklama: "Balık yemleri ve akvaryum bakım ürünlerini inceleyip detayına geçebilirsiniz."
+                },
+                ekipman: {
+                    etiket: "Ekipman & Bakım",
+                    baslik: "Kum, Kafes, Tasma ve Bakım Ürünleri",
+                    aciklama: "Günlük bakım, temizlik ve yaşam alanı ekipmanlarını seçebilirsiniz."
+                }
+            };
+
+            const varsayilanUrunAdlari = [
+                "kuzu etli köpek maması",
+                "somonlu kedi maması",
+                "topaklanan kedi kumu",
+                "cam fanus & su seti",
+                "pul & granül balık yemi",
+                "kuş kafesi & tünek seti",
+                "akıllı mama kabı",
+                "doğal ödül bisküvisi",
+                "tüy bakım şampuanı",
+                "yavru dostu kuru mama",
+                "gezdirme tasması seti",
+                "pati & bakım kiti"
+            ];
+
+            function escapeHtml(str) {
+                return String(str || "")
+                    .replace(/&/g, "&amp;")
+                    .replace(/</g, "&lt;")
+                    .replace(/>/g, "&gt;")
+                    .replace(/"/g, "&quot;");
+            }
+
+            function kategoriTahminEt(ad) {
+                const k = (ad || "").toLowerCase();
+                if (k.includes("balık") || k.includes("fanus") || k.includes("akvaryum")) return "balik";
+                if (k.includes("mama") || k.includes("bisküvi") || k.includes("ödül")) return "mama";
+                return "ekipman";
+            }
+
+            function kategoriEtiketAdi(kat) {
+                if (kat === "mama") return "Mama";
+                if (kat === "balik") return "Balık Yemi";
+                return "Ekipman & Bakım";
+            }
+
+            function gorselTahminEt(ad, kat) {
+                const k = (ad || "").toLowerCase();
+                if (k.includes("kuzu")) return "img/kuzu-etli-mama.jpg.jpeg";
+                if (k.includes("somon")) return "img/somonlu-kedi-mamasi.jpg.jpeg";
+                if (k.includes("bisküvi") || k.includes("ödül")) return "img/odul-biskuvisi.jpg.jpeg";
+                if (k.includes("yavru")) return "img/yavru-kuru-mama.jpg.jpeg";
+                if (k.includes("balık")) return "img/balik-yemi.jpg.jpeg";
+                if (k.includes("fanus")) return "img/cam-fanus-seti.jpg.jpeg";
+                if (k.includes("kum")) return "img/dogal-kedi-kumu.jpg.jpeg";
+                if (k.includes("kafes") || k.includes("kuş")) return "img/kus-kafesi-seti.jpg.jpeg";
+                if (k.includes("akıllı") || k.includes("kap")) return "img/akilli-mama-kabi.jpg.jpeg";
+                if (k.includes("şampuan") || k.includes("kuaför")) return "img/vip-kuafor-bakimi.jpg.jpeg";
+                if (k.includes("tasma")) return "img/gezdirme-tasmasi.jpg.jpeg";
+                if (k.includes("pati") || k.includes("kit")) return "img/pati-bakim-kiti.jpg.jpeg";
+                if (kat === "balik") return "img/balik-yemi.jpg.jpeg";
+                if (kat === "mama") return "img/kuzu-etli-mama.jpg.jpeg";
+                return "img/akilli-mama-kabi.jpg.jpeg";
+            }
+
+            function adminUrunleriniSenkronizeEt() {
+                const grid = document.getElementById("urunGrid");
+                if (!grid) return;
+                try {
+                    const kayitli = JSON.parse(localStorage.getItem(URUN_KEY) || "[]");
+                    if (!Array.isArray(kayitli) || kayitli.length === 0) return;
+
+                    const mevcutKartHaritasi = new Map();
+                    grid.querySelectorAll(".urun-kart").forEach((kart) => {
+                        const adKey = (kart.getAttribute("data-ad") || "").trim().toLowerCase();
+                        if (adKey) mevcutKartHaritasi.set(adKey, kart);
+                    });
+
+                    kayitli.forEach((u) => {
+                        const ad = (u && u.ad ? u.ad : "").trim();
+                        const fiyat = (u && u.fiyat ? u.fiyat : "₺0").trim();
+                        if (!ad) return;
+                        const adKey = ad.toLowerCase();
+
+                        if (mevcutKartHaritasi.has(adKey)) {
+                            const kart = mevcutKartHaritasi.get(adKey);
+                            kart.setAttribute("data-fiyat", fiyat);
+                            const fiyatBasligi = kart.querySelector("h5.text-primary");
+                            if (fiyatBasligi) fiyatBasligi.textContent = fiyat;
+                        } else if (!varsayilanUrunAdlari.includes(adKey)) {
+                            const kat = kategoriTahminEt(ad);
+                            const gorsel = gorselTahminEt(ad, kat);
+                            const col = document.createElement("div");
+                            col.className = "col-sm-6 col-lg-3 urun-kart";
+                            col.setAttribute("data-kategori", kat);
+                            col.setAttribute("data-ad", ad);
+                            col.setAttribute("data-fiyat", fiyat);
+                            col.setAttribute("data-gorsel", gorsel);
+                            col.innerHTML = `<div class="product-item position-relative bg-light d-flex flex-column text-center p-3 h-100">
+                                                <img class="img-fluid mb-4 mx-auto" src="${escapeHtml(gorsel)}" alt="${escapeHtml(ad)}" style="height:200px;object-fit:contain;">
+                                                <span class="small text-uppercase text-muted mb-1">${escapeHtml(kategoriEtiketAdi(kat))}</span>
+                                                <h6 class="text-uppercase">${escapeHtml(ad)}</h6>
+                                                <h5 class="text-primary mb-0">${escapeHtml(fiyat)}</h5>
+                                                <div class="btn-action d-flex justify-content-center">
+                                                    <button type="button" class="btn btn-primary py-2 px-3 sepete-hizli-ekle" title="Sepete Ekle"><i class="bi bi-cart"></i></button>
+                                                    <a class="btn btn-primary py-2 px-3" href="detail.html" title="Detayı İncele"><i class="bi bi-eye"></i></a>
+                                                </div>
+                                            </div>`;
+                            grid.appendChild(col);
+                        }
+                    });
+                } catch (e) { }
+            }
+
+            function sepetiAl() {
+                try {
+                    const veri = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+                    return Array.isArray(veri) ? veri : [];
+                } catch (e) {
+                    return [];
+                }
+            }
+
+            function sepetSayacGuncelle() {
+                const navSayac = document.getElementById("navbarSepetAdet");
+                if (!navSayac) return;
+                const toplam = sepetiAl().reduce((top, u) => top + (parseInt(u.adet, 10) || 0), 0);
+                navSayac.textContent = toplam;
+            }
+
+            function kategoriUygula(kategori, kaydir) {
+                const secili = kategoriBilgileri[kategori] ? kategori : "all";
+                const info = kategoriBilgileri[secili];
+
+                const etiketEl = document.getElementById("kategoriEtiket");
+                const baslikEl = document.getElementById("kategoriBaslik");
+                const aciklamaEl = document.getElementById("kategoriAciklama");
+
+                if (etiketEl) etiketEl.textContent = info.etiket;
+                if (baslikEl) baslikEl.textContent = info.baslik;
+                if (aciklamaEl) aciklamaEl.textContent = info.aciklama;
+
+                document.querySelectorAll(".kategori-btn").forEach(function (btn) {
+                    const btnKat = btn.getAttribute("data-kategori");
+                    if (btnKat === secili) {
+                        btn.classList.remove("btn-outline-primary");
+                        btn.classList.add("btn-primary");
+                    } else {
+                        btn.classList.remove("btn-primary");
+                        btn.classList.add("btn-outline-primary");
+                    }
+                });
+
+                document.querySelectorAll("#urunGrid .urun-kart").forEach(function (kart) {
+                    const kartKat = (kart.getAttribute("data-kategori") || "").toLowerCase();
+                    if (secili === "all" || kartKat === secili) {
+                        kart.classList.remove("d-none");
+                        kart.style.display = "";
+                    } else {
+                        kart.classList.add("d-none");
+                        kart.style.display = "none";
+                    }
+                });
+
+                if (kaydir) {
+                    const el = document.getElementById("urun-listesi");
+                    if (el) {
+                        el.scrollIntoView({ behavior: "smooth", block: "start" });
+                    }
+                }
+            }
+
+            document.addEventListener("DOMContentLoaded", function () {
+                adminUrunleriniSenkronizeEt();
+                sepetSayacGuncelle();
+
+                const params = new URLSearchParams(window.location.search);
+                const baslangicKategori = (params.get("kategori") || "all").toLowerCase();
+                kategoriUygula(baslangicKategori, baslangicKategori !== "all");
+
+                document.querySelectorAll(".kategori-btn").forEach(function (btn) {
+                    btn.addEventListener("click", function () {
+                        const secili = (btn.getAttribute("data-kategori") || "all").toLowerCase();
+                        const yeniUrl = secili === "all" ? "product.html" : "product.html?kategori=" + secili;
+                        history.replaceState(null, "", yeniUrl);
+                        kategoriUygula(secili, false);
+                    });
+                });
+
+                document.getElementById("urunGrid")?.addEventListener("click", function (e) {
+                    const btn = e.target.closest(".sepete-hizli-ekle");
+                    if (!btn) return;
+                    const kart = btn.closest(".urun-kart");
+                    if (!kart) return;
+                    const ad = (kart.getAttribute("data-ad") || "Ürün").trim();
+                    const fiyat = (kart.getAttribute("data-fiyat") || "₺0").trim();
+                    const gorsel = (kart.getAttribute("data-gorsel") || "").trim();
+
+                    const sepet = sepetiAl();
+                    const mevcut = sepet.find((u) => u.ad === ad);
+                    if (mevcut) {
+                        mevcut.adet += 1;
+                    } else {
+                        sepet.push({ ad: ad, fiyat: fiyat, adet: 1, gorsel: gorsel });
+                    }
+
+                    localStorage.setItem(STORAGE_KEY, JSON.stringify(sepet));
+                    sepetSayacGuncelle();
+
+                    const bildirim = document.getElementById("urunSepetBildirim");
+                    const bildirimMetin = document.getElementById("urunSepetBildirimMetin");
+                    if (bildirim && bildirimMetin) {
+                        bildirimMetin.textContent = `"${ad}" sepete eklendi.`;
+                        bildirim.classList.remove("d-none");
+                    }
+                });
+            });
+        })();
+    </script>
+</body>
+
+</html>

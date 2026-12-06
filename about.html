@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="utf-8">
+    <title>MinikDostum - Hakkımızda</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="MinikDostum, Pet Shop, İzmit Kocaeli, Hakkımızda" name="keywords">
+    <meta content="MinikDostum Pet &amp; Bakım hakkında bilgiler, misyonumuz ve vizyonumuz" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&family=Roboto:wght@700&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="lib/flaticon/font/flaticon.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+
+    <style>
+        .skip-link {
+            position: absolute;
+            left: -9999px;
+            top: 0;
+            background: #7ab730;
+            color: #ffffff;
+            padding: 8px 14px;
+            z-index: 10000;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+            .skip-link:focus {
+                left: 12px;
+                top: 12px;
+            }
+
+        .footer-sosyal-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: #495057;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+            .footer-sosyal-link:hover {
+                color: #7ab730;
+            }
+
+            .footer-sosyal-link i {
+                width: 34px;
+                height: 34px;
+                border: 1px solid #7ab730;
+                background: #ffffff;
+                color: #7ab730;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 1rem;
+                transition: all 0.2s ease;
+            }
+
+            .footer-sosyal-link:hover i {
+                background: #7ab730;
+                color: #ffffff;
+            }
+    </style>
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Ana içeriğe geç</a>
+
+    <!-- Topbar Start -->
+    <div class="container-fluid border-bottom d-none d-lg-block">
+        <div class="row gx-0">
+            <div class="col-lg-4 text-center py-2">
+                <div class="d-inline-flex align-items-center">
+                    <i class="bi bi-geo-alt fs-1 text-primary me-3"></i>
+                    <div class="text-start">
+                        <h6 class="text-uppercase mb-1">Adresimiz</h6>
+                        <span>Yenişehir Mah. Demokrasi Cad. No: 42, İzmit / Kocaeli</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 text-center border-start border-end py-2">
+                <div class="d-inline-flex align-items-center">
+                    <i class="bi bi-envelope-open fs-1 text-primary me-3"></i>
+                    <div class="text-start">
+                        <h6 class="text-uppercase mb-1">E-Posta</h6>
+                        <span>info@minikdostum.com</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 text-center py-2">
+                <div class="d-inline-flex align-items-center">
+                    <i class="bi bi-phone-vibrate fs-1 text-primary me-3"></i>
+                    <div class="text-start">
+                        <h6 class="text-uppercase mb-1">İletişim</h6>
+                        <span>+90 (262) 000 00 00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light shadow-sm py-3 py-lg-0 px-3 px-lg-0 mb-2">
+        <a href="index.html" class="navbar-brand ms-lg-5">
+            <h1 class="m-0 text-uppercase text-dark"><i class="bi bi-shop fs-1 text-primary me-3"></i>MinikDostum</h1>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Menüyü Aç/Kapat">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto py-0 align-items-lg-center">
+                <a href="index.html" class="nav-item nav-link">Ana Sayfa</a>
+
+                <div class="nav-item dropdown">
+                    <a href="about.html" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">Hakkımızda</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="about.html" class="dropdown-item" id="navHakkimizdaLink">Hakkımızda Sayfası</a>
+                        <a href="about.html#misyon-vizyon" class="dropdown-item" id="navMisyonVizyonLink">Misyon-Vizyon</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="product.html" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Ürünlerimiz</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="product.html" class="dropdown-item">Tüm Ürünler (Seçim Yapın)</a>
+                        <a href="product.html?kategori=mama" class="dropdown-item">Mamalarımız</a>
+                        <a href="product.html?kategori=balik" class="dropdown-item">Balıklarımız İçin</a>
+                        <a href="product.html?kategori=ekipman" class="dropdown-item">Ekipman &amp; Bakım</a>
+                        <a href="index.html#askida-mama" class="dropdown-item">Askıda Mama</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="service.html" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Birimlerimiz</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="detail.html?id=konaklama-destegi" class="dropdown-item">Konaklama Desteği</a>
+                        <a href="detail.html?id=beslenme-danismanligi" class="dropdown-item">Beslenme Danışmanlığı</a>
+                        <a href="detail.html?id=pet-kuafor-bakim" class="dropdown-item">Pet Kuaför &amp; Bakım</a>
+                        <a href="detail.html?id=gunluk-bakim" class="dropdown-item">Günlük Bakım</a>
+                        <a href="detail.html?id=egzersiz-oyun-destegi" class="dropdown-item">Egzersiz &amp; Oyun Desteği</a>
+                        <a href="detail.html?id=saglik-koruyucu-bakim" class="dropdown-item">Sağlık &amp; Koruyucu Bakım</a>
+                        <div class="dropdown-divider"></div>
+                        <a href="service.html" class="dropdown-item fw-bold">Tüm Hizmetler</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Sayfalar</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="price.html" class="dropdown-item">Paketler</a>
+                        <a href="team.html" class="dropdown-item">Ekibimiz</a>
+                        <a href="testimonial.html" class="dropdown-item">Yorumlar</a>
+                        <a href="blog.html" class="dropdown-item">Duyurular</a>
+                        <a href="istatistik.html" class="dropdown-item">Sayılarla MinikDostum</a>
+                        <a href="sepet.html" class="dropdown-item">Sepetim</a>
+                    </div>
+                </div>
+
+                <a href="sepet.html" class="btn btn-outline-primary text-uppercase fw-bold px-3 py-2 my-2 my-lg-0 ms-lg-3 d-inline-flex align-items-center gap-2">
+                    <i class="bi bi-cart3"></i>
+                    <span>Sepetim</span>
+                    <span class="badge bg-primary text-white rounded-pill" id="navbarSepetAdet">0</span>
+                </a>
+
+                <a href="contact.html" class="nav-item nav-link nav-contact bg-primary text-white px-5 ms-lg-3">İletişim <i class="bi bi-arrow-right"></i></a>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <main id="main-content">
+        <!-- Hakkımızda Açıklama Start -->
+        <div id="hakkimizda-bolumu" class="container-fluid pt-2 pb-5 bg-light">
+            <div class="container">
+                <div class="row g-4 align-items-center">
+                    <div class="col-lg-5">
+                        <img class="img-fluid w-100 rounded shadow-sm" src="img/about.jpg" alt="MinikDostum Hakkımızda" style="max-height: 290px; object-fit: cover;">
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="bg-white p-4 h-100 border-start border-5 border-primary shadow-sm">
+                            <h6 class="text-primary text-uppercase mb-1">Hakkımızda</h6>
+                            <h2 class="text-uppercase mb-3">Minik Dostlarınız İçin Güvenilir Destek</h2>
+                            <h5 class="text-body mb-2">Yenişehir Mah. Demokrasi Cad. No: 42, İzmit / Kocaeli merkezli MinikDostum Pet &amp; Bakım, evcil hayvanların beslenme, bakım ve günlük ihtiyaçlarını tek noktada sunar.</h5>
+                            <p class="text-muted mb-4">
+                                Kedi, köpek ve diğer evcil dostlarımız için yaş ve tür özelliklerine uygun mama seçenekleri, hijyenik bakım uygulamaları ve dayanıklı yaşam ekipmanlarıyla İzmit'ten tüm dostlarımıza özenli hizmet sunuyoruz.
+                            </p>
+                            <div class="d-flex flex-wrap gap-3">
+                                <a href="#misyon-vizyon" id="acMisyonVizyonBtn" class="btn btn-primary py-2 px-4 text-uppercase fw-bold">Misyon &amp; Vizyon</a>
+                                <a href="product.html" class="btn btn-outline-dark py-2 px-4 text-uppercase fw-bold">Ürünleri İncele</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Hakkımızda Açıklama End -->
+        <!-- Misyon & Vizyon Start -->
+        <div id="misyon-vizyon" class="container-fluid pt-2 pb-5 bg-light" style="display: none;">
+            <div class="container">
+                <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-2">
+                    <div class="border-start border-5 border-primary ps-5" style="max-width: 650px;">
+                        <h6 class="text-primary text-uppercase mb-1">Kurumsal Yaklaşımımız</h6>
+                        <h2 class="text-uppercase mb-0">Misyonumuz &amp; Vizyonumuz</h2>
+                    </div>
+                    <a href="about.html" id="donHakkimizdaBtn" class="btn btn-outline-dark btn-sm py-2 px-3 text-uppercase fw-bold">
+                        <i class="bi bi-arrow-left me-1"></i>Hakkımızda
+                    </a>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="bg-white p-4 h-100 border-start border-5 border-primary shadow-sm">
+                            <h4 class="text-uppercase mb-3">Misyonumuz</h4>
+                            <p class="text-muted mb-0">
+                                İzmit şubemiz ve dijital mağazamız aracılığıyla evcil dostların yaş, tür ve günlük ihtiyaçlarına uygun mama, bakım ve yaşam ürünleri sunmak; düzenli bakım desteği ve Askıda Mama kampanyasıyla sokaktaki hayvanların beslenmesine katkı sağlamaktır.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="bg-white p-4 h-100 border-start border-5 border-dark shadow-sm">
+                            <h4 class="text-uppercase mb-3">Vizyonumuz</h4>
+                            <p class="text-muted mb-0">
+                                Evcil hayvan sahiplerinin güvenle danışabildiği, ürün ve bakım süreçlerini anlaşılır ve erişilebilir kılan, yerel toplumsal faydayı merkeze alan örnek bir dijital ve yerel pet bakım platformu olmaktır.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Misyon & Vizyon End -->
+        <!-- Offer Start -->
+        <div class="container-fluid bg-offer my-5 py-5">
+            <div class="container py-5">
+                <div class="row gx-5 justify-content-start">
+                    <div class="col-lg-7">
+                        <div class="border-start border-5 border-dark ps-5 mb-5">
+                            <h6 class="text-dark text-uppercase">Özel Kampanya</h6>
+                            <h1 class="display-5 text-uppercase text-white mb-0">İlk Bakım ve Mama Paketlerinde Avantajlı Fırsatlar</h1>
+                        </div>
+                        <p class="text-white mb-4">MinikDostum İzmit şubemizi ilk kez ziyaret eden patili dostlarımız için mama seçim desteği ve kuaför bakım paketlerinde özel tanışma indirimleri sunuyoruz.</p>
+                        <a href="product.html" class="btn btn-light py-md-3 px-md-5 me-3">Ürünleri İncele</a>
+                        <a href="service.html" class="btn btn-outline-light py-md-3 px-md-5">Hizmetlerimiz</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Offer End -->
+        <!-- Team Start -->
+        <div class="container-fluid py-5">
+            <div class="container">
+                <div class="border-start border-5 border-primary ps-5 mb-5" style="max-width: 600px;">
+                    <h6 class="text-primary text-uppercase">Ekibimiz</h6>
+                    <h1 class="display-5 text-uppercase mb-0">Deneyimli Bakım ve Danışmanlık Ekibimiz</h1>
+                </div>
+                <div class="owl-carousel team-carousel position-relative" style="padding-right: 25px;">
+                    <div class="team-item">
+                        <div class="position-relative overflow-hidden">
+                            <img class="img-fluid w-100" src="img/team-1.jpg" alt="Elif Yılmaz">
+                            <div class="team-overlay">
+                                <div class="d-flex align-items-center justify-content-start">
+                                    <a class="btn btn-light btn-square mx-1" href="#"><i class="bi bi-twitter"></i></a>
+                                    <a class="btn btn-light btn-square mx-1" href="#"><i class="bi bi-facebook"></i></a>
+                                    <a class="btn btn-light btn-square mx-1" href="#"><i class="bi bi-linkedin"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-light text-center p-4">
+                            <h5 class="text-uppercase">Elif Yılmaz</h5>
+                            <p class="m-0">Pet Kuaför &amp; Bakım Uzmanı</p>
+                        </div>
+                    </div>
+                    <div class="team-item">
+                        <div class="position-relative overflow-hidden">
+                            <img class="img-fluid w-100" src="img/team-2.jpg" alt="Mert Kaya">
+                            <div class="team-overlay">
+                                <div class="d-flex align-items-center justify-content-start">
+                                    <a class="btn btn-light btn-square mx-1" href="#"><i class="bi bi-twitter"></i></a>
+                                    <a class="btn btn-light btn-square mx-1" href="#"><i class="bi bi-facebook"></i></a>
+                                    <a class="btn btn-light btn-square mx-1" href="#"><i class="bi bi-linkedin"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-light text-center p-4">
+                            <h5 class="text-uppercase">Mert Kaya</h5>
+                            <p class="m-0">Beslenme &amp; Ürün Danışmanı</p>
+                        </div>
+                    </div>
+                    <div class="team-item">
+                        <div class="position-relative overflow-hidden">
+                            <img class="img-fluid w-100" src="img/team-3.jpg" alt="Selin Demir">
+                            <div class="team-overlay">
+                                <div class="d-flex align-items-center justify-content-start">
+                                    <a class="btn btn-light btn-square mx-1" href="#"><i class="bi bi-twitter"></i></a>
+                                    <a class="btn btn-light btn-square mx-1" href="#"><i class="bi bi-facebook"></i></a>
+                                    <a class="btn btn-light btn-square mx-1" href="#"><i class="bi bi-linkedin"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-light text-center p-4">
+                            <h5 class="text-uppercase">Selin Demir</h5>
+                            <p class="m-0">Günlük Bakım Sorumlusu</p>
+                        </div>
+                    </div>
+                    <div class="team-item">
+                        <div class="position-relative overflow-hidden">
+                            <img class="img-fluid w-100" src="img/team-4.jpg" alt="Burak Arslan">
+                            <div class="team-overlay">
+                                <div class="d-flex align-items-center justify-content-start">
+                                    <a class="btn btn-light btn-square mx-1" href="#"><i class="bi bi-twitter"></i></a>
+                                    <a class="btn btn-light btn-square mx-1" href="#"><i class="bi bi-facebook"></i></a>
+                                    <a class="btn btn-light btn-square mx-1" href="#"><i class="bi bi-linkedin"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-light text-center p-4">
+                            <h5 class="text-uppercase">Burak Arslan</h5>
+                            <p class="m-0">Konaklama &amp; Oyun Alanı Sorumlusu</p>
+                        </div>
+                    </div>
+                    <div class="team-item">
+                        <div class="position-relative overflow-hidden">
+                            <img class="img-fluid w-100" src="img/team-5.jpg" alt="Zeynep Aydın">
+                            <div class="team-overlay">
+                                <div class="d-flex align-items-center justify-content-start">
+                                    <a class="btn btn-light btn-square mx-1" href="#"><i class="bi bi-twitter"></i></a>
+                                    <a class="btn btn-light btn-square mx-1" href="#"><i class="bi bi-facebook"></i></a>
+                                    <a class="btn btn-light btn-square mx-1" href="#"><i class="bi bi-linkedin"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-light text-center p-4">
+                            <h5 class="text-uppercase">Zeynep Aydın</h5>
+                            <p class="m-0">Müşteri İlişkileri &amp; Randevu</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Team End -->
+    </main>
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-light mt-5 py-5">
+        <div class="container pt-5">
+            <div class="row g-5">
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="text-uppercase border-start border-5 border-primary ps-3 mb-4">İletişim Bilgileri</h5>
+                    <p class="mb-4">MinikDostum Pet &amp; Bakım olarak evcil dostlarınız için buradayız.</p>
+                    <p class="mb-2"><i class="bi bi-geo-alt text-primary me-2"></i>Yenişehir Mah. Demokrasi Cad. No: 42, İzmit / Kocaeli</p>
+                    <p class="mb-2"><i class="bi bi-envelope-open text-primary me-2"></i>info@minikdostum.com</p>
+                    <p class="mb-0"><i class="bi bi-telephone text-primary me-2"></i>+90 (262) 000 00 00</p>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="text-uppercase border-start border-5 border-primary ps-3 mb-4">Hızlı Bağlantılar</h5>
+                    <div class="d-flex flex-column">
+                        <a class="text-body mb-2" href="index.html"><i class="bi bi-arrow-right text-primary me-2"></i>Ana Sayfa</a>
+                        <a class="text-body mb-2" href="about.html"><i class="bi bi-arrow-right text-primary me-2"></i>Hakkımızda</a>
+                        <a class="text-body mb-2" href="about.html#misyon-vizyon"><i class="bi bi-arrow-right text-primary me-2"></i>Misyon-Vizyon</a>
+                        <a class="text-body mb-2" href="service.html"><i class="bi bi-arrow-right text-primary me-2"></i>Hizmetler</a>
+                        <a class="text-body mb-2" href="product.html"><i class="bi bi-arrow-right text-primary me-2"></i>Ürünler</a>
+                        <a class="text-body mb-2" href="istatistik.html"><i class="bi bi-arrow-right text-primary me-2"></i>Sayılarla MinikDostum</a>
+                        <a class="text-body mb-2" href="contact.html"><i class="bi bi-arrow-right text-primary me-2"></i>İletişim</a>
+                        <a class="text-body mb-2" href="sepet.html"><i class="bi bi-arrow-right text-primary me-2"></i>Sepetim</a>
+                        <a class="text-body" href="admin.html"><i class="bi bi-arrow-right text-primary me-2"></i>Admin Paneli</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <h5 class="text-uppercase border-start border-5 border-primary ps-3 mb-4">Sosyal Medya</h5>
+                    <div class="d-flex flex-column gap-3 mb-4">
+                        <a href="https://instagram.com/minikdostum" target="_blank" rel="noopener noreferrer" class="footer-sosyal-link">
+                            <i class="bi bi-instagram"></i>
+                            <span>instagram.com/minikdostum</span>
+                        </a>
+                        <a href="https://twitter.com/minikdostum" target="_blank" rel="noopener noreferrer" class="footer-sosyal-link">
+                            <i class="bi bi-twitter"></i>
+                            <span>twitter.com/minikdostum</span>
+                        </a>
+                        <a href="https://facebook.com/minikdostum" target="_blank" rel="noopener noreferrer" class="footer-sosyal-link">
+                            <i class="bi bi-facebook"></i>
+                            <span>facebook.com/minikdostum</span>
+                        </a>
+                        <a href="https://youtube.com/@minikdostum" target="_blank" rel="noopener noreferrer" class="footer-sosyal-link">
+                            <i class="bi bi-youtube"></i>
+                            <span>youtube.com/@minikdostum</span>
+                        </a>
+                    </div>
+                    <p class="mb-1 small"><strong>Tasarımcı:</strong> Zeynep Umutlu</p>
+                    <p class="mb-0 small text-muted">Hazır HTML şablon üzerine MinikDostum için düzenlenmiştir.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid bg-dark text-white-50 py-4">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-md-6 text-center text-md-start"><p class="mb-md-0">&copy; <a class="text-white" href="index.html">MinikDostum</a>. Tüm Hakları Saklıdır.</p></div>
+                <div class="col-md-6 text-center text-md-end"><p class="mb-0">Tasarım: <span class="text-white">Zeynep Umutlu</span> | Şablon: <a class="text-white" href="https://htmlcodex.com">HTML Codex</a></p></div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-primary py-3 fs-4 back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+
+    <script>
+        (function () {
+            const hakkimizdaEl = document.getElementById("hakkimizda-bolumu");
+            const misyonVizyonEl = document.getElementById("misyon-vizyon");
+
+            function gorunumuAyarla() {
+                const isMisyonVizyon = window.location.hash === "#misyon-vizyon";
+                if (hakkimizdaEl) {
+                    hakkimizdaEl.style.display = isMisyonVizyon ? "none" : "";
+                }
+                if (misyonVizyonEl) {
+                    misyonVizyonEl.style.display = isMisyonVizyon ? "" : "none";
+                }
+            }
+
+            gorunumuAyarla();
+            window.addEventListener("hashchange", gorunumuAyarla);
+
+            document.getElementById("acMisyonVizyonBtn")?.addEventListener("click", function (e) {
+                e.preventDefault();
+                window.location.hash = "misyon-vizyon";
+                gorunumuAyarla();
+                window.scrollTo({ top: 0, behavior: "smooth" });
+            });
+
+            document.getElementById("navMisyonVizyonLink")?.addEventListener("click", function () {
+                setTimeout(function () {
+                    gorunumuAyarla();
+                    window.scrollTo({ top: 0, behavior: "smooth" });
+                }, 10);
+            });
+
+            document.getElementById("navHakkimizdaLink")?.addEventListener("click", function () {
+                if (window.location.pathname.endsWith("about.html")) {
+                    history.replaceState(null, "", "about.html");
+                    gorunumuAyarla();
+                }
+            });
+
+            document.getElementById("donHakkimizdaBtn")?.addEventListener("click", function (e) {
+                e.preventDefault();
+                history.replaceState(null, "", "about.html");
+                gorunumuAyarla();
+                window.scrollTo({ top: 0, behavior: "smooth" });
+            });
+
+            const sayacEl = document.getElementById("navbarSepetAdet");
+            if (sayacEl) {
+                try {
+                    const sepet = JSON.parse(localStorage.getItem("md_sepet") || "[]");
+                    const toplam = Array.isArray(sepet) ? sepet.reduce((t, i) => t + (parseInt(i.adet, 10) || 0), 0) : 0;
+                    sayacEl.textContent = toplam;
+                } catch (e) { }
+            }
+        })();
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="utf-8">
+    <title>MinikDostum - Detay Sayfası</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="MinikDostum, Pet Shop, İzmit Kocaeli, Detay" name="keywords">
+    <meta content="MinikDostum ürün ve bakım detay sayfası" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&family=Roboto:wght@700&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="lib/flaticon/font/flaticon.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Ana içeriğe geç</a>
+
+    <!-- Topbar Start -->
+    <div class="container-fluid border-bottom d-none d-lg-block">
+        <div class="row gx-0">
+            <div class="col-lg-4 text-center py-2">
+                <div class="d-inline-flex align-items-center">
+                    <i class="bi bi-geo-alt fs-1 text-primary me-3"></i>
+                    <div class="text-start">
+                        <h6 class="text-uppercase mb-1">Adresimiz</h6>
+                        <span>Yenişehir Mah. Demokrasi Cad. No: 42, İzmit / Kocaeli</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 text-center border-start border-end py-2">
+                <div class="d-inline-flex align-items-center">
+                    <i class="bi bi-envelope-open fs-1 text-primary me-3"></i>
+                    <div class="text-start">
+                        <h6 class="text-uppercase mb-1">E-Posta</h6>
+                        <span>info@minikdostum.com</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 text-center py-2">
+                <div class="d-inline-flex align-items-center">
+                    <i class="bi bi-phone-vibrate fs-1 text-primary me-3"></i>
+                    <div class="text-start">
+                        <h6 class="text-uppercase mb-1">İletişim</h6>
+                        <span>+90 (262) 000 00 00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light shadow-sm py-3 py-lg-0 px-3 px-lg-0 mb-5">
+        <a href="index.html" class="navbar-brand ms-lg-5">
+            <h1 class="m-0 text-uppercase text-dark"><i class="bi bi-shop fs-1 text-primary me-3"></i>MinikDostum</h1>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-label="Menüyü aç">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto py-0 align-items-lg-center">
+                <a href="index.html" class="nav-item nav-link">Ana Sayfa</a>
+
+                <div class="nav-item dropdown">
+                    <a href="about.html" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Hakkımızda</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="about.html" class="dropdown-item">Hakkımızda Sayfası</a>
+                        <a href="about.html#misyon-vizyon" class="dropdown-item">Misyon-Vizyon</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="product.html" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Ürünlerimiz</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="product.html" class="dropdown-item">Tüm Ürünler (Seçim Yapın)</a>
+                        <a href="product.html?kategori=mama" class="dropdown-item">Mamalarımız</a>
+                        <a href="product.html?kategori=balik" class="dropdown-item">Balıklarımız İçin</a>
+                        <a href="product.html?kategori=ekipman" class="dropdown-item">Ekipman &amp; Bakım</a>
+                        <a href="index.html#askida-mama" class="dropdown-item">Askıda Mama</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="service.html" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Birimlerimiz</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="detail.html?id=konaklama-destegi" class="dropdown-item">Konaklama Desteği</a>
+                        <a href="detail.html?id=beslenme-danismanligi" class="dropdown-item">Beslenme Danışmanlığı</a>
+                        <a href="detail.html?id=pet-kuafor-bakim" class="dropdown-item">Pet Kuaför &amp; Bakım</a>
+                        <a href="detail.html?id=gunluk-bakim" class="dropdown-item">Günlük Bakım</a>
+                        <a href="detail.html?id=egzersiz-oyun-destegi" class="dropdown-item">Egzersiz &amp; Oyun Desteği</a>
+                        <a href="detail.html?id=saglik-koruyucu-bakim" class="dropdown-item">Sağlık &amp; Koruyucu Bakım</a>
+                        <div class="dropdown-divider"></div>
+                        <a href="service.html" class="dropdown-item fw-bold">Tüm Hizmetler</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">Sayfalar</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="price.html" class="dropdown-item">Paketler</a>
+                        <a href="team.html" class="dropdown-item">Ekibimiz</a>
+                        <a href="testimonial.html" class="dropdown-item">Yorumlar</a>
+                        <a href="blog.html" class="dropdown-item">Duyurular</a>
+                        <a href="istatistik.html" class="dropdown-item">Sayılarla MinikDostum</a>
+                        <a href="sepet.html" class="dropdown-item">Sepetim</a>
+                    </div>
+                </div>
+
+                <a href="sepet.html" class="btn btn-outline-primary text-uppercase fw-bold px-3 py-2 my-2 my-lg-0 ms-lg-3 d-inline-flex align-items-center gap-2">
+                    <i class="bi bi-cart3"></i>
+                    <span>Sepetim</span>
+                    <span class="badge bg-primary text-white rounded-pill" id="navbarSepetAdet">0</span>
+                </a>
+
+                <a href="contact.html" class="nav-item nav-link nav-contact bg-primary text-white px-5 ms-lg-3">İletişim <i class="bi bi-arrow-right"></i></a>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <main id="main-content">
+        <!-- Detail Start -->
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-8">
+                    <!-- Detail Content Start -->
+                    <div class="mb-5">
+                        <div class="bg-light p-4 mb-4 text-center">
+                            <img id="detail-image" class="img-fluid mx-auto" src="img/kuzu-etli-mama.jpg.jpeg" alt="Kuzu Etli Köpek Maması" style="max-height: 360px; object-fit: contain;">
+                        </div>
+                        <div class="d-flex align-items-center flex-wrap mb-3">
+                            <small id="detail-category" class="me-4"><i class="bi bi-bookmarks me-2 text-primary"></i>Beslenme</small>
+                            <small id="detail-availability" class="me-4"><i class="bi bi-check-circle me-2 text-primary"></i>İzmit Şubesi</small>
+                            <span id="detail-price" class="h4 text-primary mb-0 ms-auto">₺1.250</span>
+                        </div>
+                        <h1 id="detail-title" class="text-uppercase mb-3">Kuzu Etli Köpek Maması</h1>
+                        <p id="detail-summary" class="lead text-dark mb-4">Hassas sindirime uygun günlük mama seçeneği.</p>
+                        <p id="detail-desc-1" class="mb-4">Hassas sindirim sistemine sahip köpeklerin günlük besin ihtiyacını dengeli şekilde karşılamak üzere hazırlanmış bir mama seçeneğidir.</p>
+                        <p id="detail-desc-2" class="mb-4">İzmit merkez şubemizde dostunuzun yaşına, kilosuna ve günlük aktivite düzeyine göre uygun porsiyon ve seçenekler hakkında bilgi alabilirsiniz.</p>
+
+                        <!-- Özellikler Listesi Start -->
+                        <div class="bg-light p-4 border-start border-5 border-primary mt-4">
+                            <h5 class="text-uppercase mb-3">Özellikler</h5>
+                            <ul id="detail-features" class="list-unstyled mb-0">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>10 kg paket seçeneği</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Hassas sindirim sistemine uygun formül</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Günlük protein, vitamin ve mineral dengesi</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Yetişkin köpeklerin günlük öğün düzenine uygun</li>
+                                <li class="mb-0"><i class="bi bi-check-circle-fill text-primary me-2"></i>İzmit merkez şubesinden porsiyon ve seçim desteği</li>
+                            </ul>
+                        </div>
+                        <!-- Özellikler Listesi End -->
+
+                        <div id="detail-actions" class="mt-4 d-flex flex-wrap gap-3">
+                            <button type="button" id="sepeteEkleBtn" class="btn btn-primary py-2 px-4 text-uppercase fw-bold urun-sepet-aksiyon">
+                                <i class="bi bi-cart-plus me-2"></i>Sepete Ekle
+                            </button>
+                            <a href="sepet.html" class="btn btn-outline-dark py-2 px-4 text-uppercase fw-bold urun-sepet-aksiyon">
+                                <i class="bi bi-cart3 me-2"></i>Sepete Git (<span id="detailSepetSayac">0</span>)
+                            </a>
+                            <a href="index.html#one-cikanlar" class="btn btn-outline-primary py-2 px-4 urun-sepet-aksiyon">Öne Çıkanlara Dön</a>
+                            <a href="product.html" class="btn btn-outline-dark py-2 px-4 urun-sepet-aksiyon">Tüm Ürünler</a>
+                            <a href="service.html" class="btn btn-outline-dark py-2 px-4 d-none hizmet-aksiyon">Tüm Hizmetler</a>
+                        </div>
+                        <div id="detailSepetMesaj" class="alert alert-success mt-3 mb-0 d-none">
+                            Ürün sepete eklendi. Sepetim sayfasından görüntüleyebilirsiniz.
+                        </div>
+                    </div>
+                    <!-- Detail Content End -->
+                </div>
+
+                <!-- Sidebar Start -->
+                <div class="col-lg-4">
+                    <div class="mb-5">
+                        <h3 class="text-uppercase border-start border-5 border-primary ps-3 mb-4">Diğer Öne Çıkanlar</h3>
+                        <div class="d-flex flex-column justify-content-start">
+                            <a class="h5 bg-light py-2 px-3 mb-2" href="detail.html?id=kuzu-etli-mama"><i class="bi bi-arrow-right me-2 text-primary"></i>Kuzu Etli Köpek Maması</a>
+                            <a class="h5 bg-light py-2 px-3 mb-2" href="detail.html?id=somonlu-kedi-mamasi"><i class="bi bi-arrow-right me-2 text-primary"></i>Somonlu Kedi Maması</a>
+                            <a class="h5 bg-light py-2 px-3 mb-2" href="detail.html?id=dogal-kedi-kumu"><i class="bi bi-arrow-right me-2 text-primary"></i>Topaklanan Kedi Kumu</a>
+                            <a class="h5 bg-light py-2 px-3 mb-2" href="detail.html?id=cam-fanus-seti"><i class="bi bi-arrow-right me-2 text-primary"></i>Cam Fanus &amp; Su Seti</a>
+                            <a class="h5 bg-light py-2 px-3 mb-2" href="detail.html?id=akilli-mama-kabi"><i class="bi bi-arrow-right me-2 text-primary"></i>Akıllı Mama Kabı</a>
+                        </div>
+                    </div>
+
+                    <div class="bg-light p-4">
+                        <h4 class="text-uppercase border-start border-5 border-primary ps-3 mb-3">İzmit Şubemiz</h4>
+                        <p class="mb-2"><i class="bi bi-geo-alt text-primary me-2"></i>Yenişehir Mah. Demokrasi Cad. No: 42, İzmit / Kocaeli</p>
+                        <p class="mb-2"><i class="bi bi-telephone text-primary me-2"></i>+90 (262) 000 00 00</p>
+                        <p class="mb-0"><i class="bi bi-envelope text-primary me-2"></i>info@minikdostum.com</p>
+                    </div>
+                </div>
+                <!-- Sidebar End -->
+            </div>
+        </div>
+        <!-- Detail End -->
+    </main>
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-light mt-5 py-5">
+        <div class="container pt-5">
+            <div class="row g-5">
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="text-uppercase border-start border-5 border-primary ps-3 mb-4">İletişim Bilgileri</h5>
+                    <p class="mb-4">MinikDostum Pet &amp; Bakım olarak evcil dostlarınız için buradayız.</p>
+                    <p class="mb-2"><i class="bi bi-geo-alt text-primary me-2"></i>Yenişehir Mah. Demokrasi Cad. No: 42, İzmit / Kocaeli</p>
+                    <p class="mb-2"><i class="bi bi-envelope-open text-primary me-2"></i>info@minikdostum.com</p>
+                    <p class="mb-0"><i class="bi bi-telephone text-primary me-2"></i>+90 (262) 000 00 00</p>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="text-uppercase border-start border-5 border-primary ps-3 mb-4">Hızlı Bağlantılar</h5>
+                    <div class="d-flex flex-column">
+                        <a class="text-body mb-2" href="index.html"><i class="bi bi-arrow-right text-primary me-2"></i>Ana Sayfa</a>
+                        <a class="text-body mb-2" href="about.html"><i class="bi bi-arrow-right text-primary me-2"></i>Hakkımızda</a>
+                        <a class="text-body mb-2" href="about.html#misyon-vizyon"><i class="bi bi-arrow-right text-primary me-2"></i>Misyon-Vizyon</a>
+                        <a class="text-body mb-2" href="service.html"><i class="bi bi-arrow-right text-primary me-2"></i>Hizmetler</a>
+                        <a class="text-body mb-2" href="product.html"><i class="bi bi-arrow-right text-primary me-2"></i>Ürünler</a>
+                        <a class="text-body mb-2" href="istatistik.html"><i class="bi bi-arrow-right text-primary me-2"></i>Sayılarla MinikDostum</a>
+                        <a class="text-body mb-2" href="contact.html"><i class="bi bi-arrow-right text-primary me-2"></i>İletişim</a>
+                        <a class="text-body mb-2" href="sepet.html"><i class="bi bi-arrow-right text-primary me-2"></i>Sepetim</a>
+                        <a class="text-body" href="admin.html"><i class="bi bi-arrow-right text-primary me-2"></i>Admin Paneli</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <h5 class="text-uppercase border-start border-5 border-primary ps-3 mb-4">Sosyal Medya</h5>
+                    <div class="d-flex flex-column gap-3 mb-4">
+                        <a href="https://instagram.com/minikdostum" target="_blank" rel="noopener noreferrer" class="footer-sosyal-link">
+                            <i class="bi bi-instagram"></i>
+                            <span>instagram.com/minikdostum</span>
+                        </a>
+                        <a href="https://twitter.com/minikdostum" target="_blank" rel="noopener noreferrer" class="footer-sosyal-link">
+                            <i class="bi bi-twitter"></i>
+                            <span>twitter.com/minikdostum</span>
+                        </a>
+                        <a href="https://facebook.com/minikdostum" target="_blank" rel="noopener noreferrer" class="footer-sosyal-link">
+                            <i class="bi bi-facebook"></i>
+                            <span>facebook.com/minikdostum</span>
+                        </a>
+                        <a href="https://youtube.com/@minikdostum" target="_blank" rel="noopener noreferrer" class="footer-sosyal-link">
+                            <i class="bi bi-youtube"></i>
+                            <span>youtube.com/@minikdostum</span>
+                        </a>
+                    </div>
+                    <p class="mb-1 small"><strong>Tasarımcı:</strong> Zeynep Umutlu</p>
+                    <p class="mb-0 small text-muted">Hazır HTML şablon üzerine MinikDostum için düzenlenmiştir.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid bg-dark text-white-50 py-4">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-md-6 text-center text-md-start"><p class="mb-md-0">&copy; <a class="text-white" href="index.html">MinikDostum</a>. Tüm Hakları Saklıdır.</p></div>
+                <div class="col-md-6 text-center text-md-end"><p class="mb-0">Tasarım: <span class="text-white">Zeynep Umutlu</span> | Şablon: <a class="text-white" href="https://htmlcodex.com">HTML Codex</a></p></div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-primary py-3 fs-4 back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    <script src="js/fiyat-senkron.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const featuredData = {
+                "kuzu-etli-mama": {
+                    isService: false,
+                    category: "Beslenme",
+                    availability: "İzmit Şubesi",
+                    price: "₺1.250",
+                    title: "Kuzu Etli Köpek Maması",
+                    image: "img/kuzu-etli-mama.jpg.jpeg",
+                    summary: "Hassas sindirime uygun günlük yetişkin köpek maması seçeneği.",
+                    desc1: "Hassas sindirim sistemine sahip köpeklerin günlük protein, vitamin ve mineral ihtiyacını dengeli şekilde karşılamak üzere hazırlanmış kuru mama seçeneğidir.",
+                    desc2: "İzmit merkez şubemizde dostunuzun yaşına, kilosuna ve günlük aktivite düzeyine göre uygun porsiyon ve seçenekler hakkında bilgi alabilirsiniz.",
+                    features: [
+                        "10 kg paket seçeneği",
+                        "Hassas sindirim sistemine uygun formül",
+                        "Günlük protein, vitamin ve mineral dengesi",
+                        "Yetişkin köpeklerin günlük öğün düzenine uygun",
+                        "İzmit merkez şubesinden porsiyon ve seçim desteği"
+                    ]
+                },
+                "somonlu-kedi-mamasi": {
+                    isService: false,
+                    category: "Beslenme",
+                    availability: "İzmit Şubesi",
+                    price: "₺980",
+                    title: "Somonlu Kedi Maması",
+                    image: "img/somonlu-kedi-mamasi.jpg.jpeg",
+                    summary: "Tüy sağlığı ve lezzetli öğünler için somon içerikli kedi maması.",
+                    desc1: "Kedilerin günlük beslenme düzenine uygun, omega yağ asitleriyle desteklenmiş somonlu mama seçeneğidir.",
+                    desc2: "Yenişehir Mah. Demokrasi Cad. No: 42, İzmit şubemizde kedinizin yaşına ve günlük tüketim alışkanlığına uygun seçenekleri inceleyebilirsiniz.",
+                    features: [
+                        "5 kg paket seçeneği",
+                        "Omega yağ asitleriyle tüy ve deri bakımını destekler",
+                        "Kedilerin damak tadına uygun seçkin içerik",
+                        "Günlük beslenme rutininde kolay porsiyonlama",
+                        "İzmit şubesinde yaş ve türe uygun danışmanlık"
+                    ]
+                },
+                "dogal-kedi-kumu": {
+                    isService: false,
+                    category: "Hijyen & Kum",
+                    availability: "İzmit Şubesi",
+                    price: "₺460",
+                    title: "Topaklanan Kedi Kumu",
+                    image: "img/dogal-kedi-kumu.jpg.jpeg",
+                    summary: "Hızlı topaklanma ve etkili koku kontrolü sağlayan doğal kedi kumu.",
+                    desc1: "Günlük temizliği kolaylaştıran topaklanma yapısı ve düşük tozlanma özelliğiyle ev içi hijyenini destekleyen kedi kumudur.",
+                    desc2: "İzmit şubemizde farklı paket boyları ve koku kontrol seçenekleri hakkında bilgi alabilirsiniz.",
+                    features: [
+                        "Hızlı topaklanma ile kolay günlük temizlik",
+                        "Ev içi ferahlık için etkili koku kontrolü",
+                        "Düşük tozlanma özelliğiyle konforlu kullanım",
+                        "Farklı paket seçenekleriyle İzmit mağazasında"
+                    ]
+                },
+                "cam-fanus-seti": {
+                    isService: false,
+                    category: "Akvaryum & Su",
+                    availability: "İzmit Şubesi",
+                    price: "₺740",
+                    title: "Cam Fanus & Su Seti",
+                    image: "img/cam-fanus-seti.jpg.jpeg",
+                    summary: "Ev ve masaüstü kullanımına uygun cam fanus ve temel su bakım seti.",
+                    desc1: "Süs balıkları için düzenli ve estetik bir yaşam alanı oluşturmaya yardımcı cam fanus ve temel bakım aksesuarları setidir.",
+                    desc2: "İzmit şubemizde kurulum, su düzenleme ve tür uyumu konusunda destek alabilirsiniz.",
+                    features: [
+                        "Ev ve masaüstü alanlara uyumlu cam tasarım",
+                        "Temel su bakım ve düzenleme aksesuarlarıyla birlikte",
+                        "Süs balıkları için düzenli yaşam alanı desteği",
+                        "Kurulum ve tür uyumu için mağaza bilgilendirmesi"
+                    ]
+                },
+                "balik-yemi": {
+                    isService: false,
+                    category: "Akvaryum & Su",
+                    availability: "İzmit Şubesi",
+                    price: "₺290",
+                    title: "Pul & Granül Balık Yemi",
+                    image: "img/balik-yemi.jpg.jpeg",
+                    summary: "Farklı boydaki akvaryum ve fanus balıkları için günlük yem seçeneği.",
+                    desc1: "Suda kolay dağılmayan, balığınızın ağız yapısına uygun pul ve granül formda günlük beslenme desteğidir.",
+                    desc2: "İzmit merkez şubemizde beslediğiniz balık türüne göre uygun yem tanecik boyutunu seçebilirsiniz.",
+                    features: [
+                        "Pul ve granül formlarla farklı balık türlerine uyum",
+                        "Suyun berraklığını korumaya yardımcı yapı",
+                        "Günlük porsiyonlamaya uygun pratik ambalaj",
+                        "Balık türüne göre tanecik boyutu seçimi"
+                    ]
+                },
+                "kus-kafesi-seti": {
+                    isService: false,
+                    category: "Kuş Ürünleri",
+                    availability: "İzmit Şubesi",
+                    price: "₺1.420",
+                    title: "Kuş Kafesi & Tünek Seti",
+                    image: "img/kus-kafesi-seti.jpg.jpeg",
+                    summary: "Muhabbet kuşu ve kanaryalar için tünek ve ekipmanlı kafes seti.",
+                    desc1: "Kuşların rahat konabileceği tünekler ve temel kafes ekipmanlarıyla birlikte sunulan kullanışlı kafes setidir.",
+                    desc2: "İzmit şubemizde kafes yerleşimi ve günlük kafes hijyeni hakkında bilgi alabilirsiniz.",
+                    features: [
+                        "Muhabbet kuşu ve kanaryalar için uygun yapı",
+                        "Ergonomik tünekler ve temel kafes ekipmanları",
+                        "Kolay temizlenebilir taban ve erişim düzeni",
+                        "Kafes yerleşimi ve hijyen önerileri"
+                    ]
+                },
+                "akilli-mama-kabi": {
+                    isService: false,
+                    category: "Ekipman & Aksesuar",
+                    availability: "İzmit Şubesi",
+                    price: "₺1.690",
+                    title: "Akıllı Mama Kabı",
+                    image: "img/akilli-mama-kabi.jpg.jpeg",
+                    summary: "Düzenli öğün ve porsiyon kontrolü sağlayan pratik mama kabı.",
+                    desc1: "Günlük beslenme saatlerini daha planlı takip etmek ve porsiyon düzeni oluşturmak için tasarlanmış mama kabıdır.",
+                    desc2: "Kolay temizlenebilir yapısı sayesinde günlük kullanımda hijyen ve düzen sağlar.",
+                    features: [
+                        "Düzenli öğün ve porsiyon planlamasına yardımcı",
+                        "Günlük beslenme rutinini kolay takip etme imkanı",
+                        "Kolay yıkanabilir ve hijyenik malzeme yapısı",
+                        "Ev içi düzenli kullanım için sağlam tasarım"
+                    ]
+                },
+                "odul-biskuvisi": {
+                    isService: false,
+                    category: "Ödül & Atıştırmalık",
+                    availability: "İzmit Şubesi",
+                    price: "₺340",
+                    title: "Doğal Ödül Bisküvisi",
+                    image: "img/odul-biskuvisi.jpg.jpeg",
+                    summary: "Eğitim ve günlük ödüllendirme için çıtır ödül bisküvisi seçeneği.",
+                    desc1: "Olumlu davranış pekiştirme ve ara öğün ödülleri için hazırlanan pratik ödül bisküvisidir.",
+                    desc2: "Günlük mama miktarıyla dengeli olacak şekilde porsiyon kontrolüyle verilmesi önerilir.",
+                    features: [
+                        "Eğitim ve olumlu pekiştirme için pratik boyut",
+                        "Ara öğünlerde keyifli atıştırmalık alternatifi",
+                        "Günlük mama porsiyonuyla dengeli kullanım",
+                        "Tazeliğini koruyan paket yapısı"
+                    ]
+                },
+                "vip-kuafor-bakimi": {
+                    isService: false,
+                    category: "Bakım & Kuaför",
+                    availability: "Randevulu Hizmet",
+                    price: "₺490",
+                    title: "Tüy Bakım Şampuanı",
+                    image: "img/vip-kuafor-bakimi.jpg.jpeg",
+                    summary: "Tüy ve cilt yapısına uygun nazik temizlik ve bakım desteği.",
+                    desc1: "Düzenli banyo ve tarama rutininin bir parçası olarak tüylerin daha bakımlı ve yumuşak görünmesine yardımcı olur.",
+                    desc2: "Dostunuzun cilt hassasiyetine uygun bakım önerileri için İzmit şubemizle iletişime geçebilirsiniz.",
+                    features: [
+                        "Tüy ve cilt yapısına uygun nazik temizlik",
+                        "Kolay taranan ve parlak tüyler için bakım desteği",
+                        "Düzenli banyo ve bakım rutinine uyumlu",
+                        "Cilt hassasiyetine göre şube bilgilendirmesi"
+                    ]
+                },
+                "yavru-kuru-mama": {
+                    isService: false,
+                    category: "Beslenme",
+                    availability: "İzmit Şubesi",
+                    price: "₺890",
+                    title: "Yavru Dostu Kuru Mama",
+                    image: "img/yavru-kuru-mama.jpg.jpeg",
+                    summary: "Gelişim dönemindeki yavru dostlar için dengeli günlük mama.",
+                    desc1: "Büyüme çağındaki yavru kedi ve köpeklerin günlük enerji ve besin ihtiyaçlarına uygun tanecik yapısına sahiptir.",
+                    desc2: "İzmit şubemizde yavrunuzun ayına göre öğün sıklığı ve mama geçişi hakkında bilgi alabilirsiniz.",
+                    features: [
+                        "300 g paket seçeneği",
+                        "Büyüme dönemine uygun enerji ve besin dengesi",
+                        "Yavru dostların tüketebileceği uygun tanecik boyutu",
+                        "Günlük öğün düzenine uygun formül",
+                        "Ay ve gelişim dönemine göre porsiyon rehberi"
+                    ]
+                },
+                "gezdirme-tasmasi": {
+                    isService: false,
+                    category: "Ekipman & Aksesuar",
+                    availability: "İzmit Şubesi",
+                    price: "₺560",
+                    title: "Gezdirme Tasması Seti",
+                    image: "img/gezdirme-tasmasi.jpg.jpeg",
+                    summary: "Günlük yürüyüşlerde konfor ve kontrol sunan gezdirme tasma seti.",
+                    desc1: "Açık hava yürüyüşlerinde güvenli tutuş ve kullanım kolaylığı sağlayan gezdirme tasması setidir.",
+                    desc2: "İzmit merkez şubemizde dostunuzun beden ölçüsüne uygun modeli deneyerek seçebilirsiniz.",
+                    features: [
+                        "Günlük yürüyüşlerde rahat tutuş ve kontrol",
+                        "Dayanıklı bağlantı ve ayarlanabilir yapı",
+                        "Açık hava aktivitelerine uygun pratik set",
+                        "İzmit şubesinde beden ölçüsüne göre seçim"
+                    ]
+                },
+                "saglik-danisma": {
+                    isService: false,
+                    category: "Danışmanlık & Bakım",
+                    availability: "İzmit Şubesi",
+                    price: "₺420",
+                    title: "Pati & Bakım Kiti",
+                    image: "img/pati-bakim-kiti.jpg.jpeg",
+                    summary: "Günlük pati ve temel bakım rutini için pratik bakım kiti.",
+                    desc1: "Yürüyüş ve dış ortam temasının ardından pati ve temel bakım adımlarını düzenli sürdürmeye yardımcı kittir.",
+                    desc2: "Mevsimsel bakım ve günlük rutin önerileri için İzmit şubemizden destek alabilirsiniz.",
+                    features: [
+                        "Yürüyüş sonrası pati ve temel bakım rutini için uygun",
+                        "Evde ve seyahatte kolay taşınabilen içerik",
+                        "Düzenli hijyen alışkanlığını destekleyen yapı",
+                        "Mevsimsel bakım önerileriyle birlikte"
+                    ]
+                },
+                "konaklama-destegi": {
+                    isService: true,
+                    category: "Hizmetler",
+                    availability: "İzmit Merkez Şube",
+                    price: "Günlük Plan",
+                    title: "Konaklama Desteği",
+                    image: "img/konaklama-destegi.jpg.jpeg",
+                    summary: "Güvenli, hijyenik ve düzenli ortamda konaklama ve bakım desteği.",
+                    desc1: "Şehir dışı seyahatlerinizde veya yoğun günlerinizde evcil dostlarınızın alışık olduğu beslenme ve dinlenme düzeni korunarak konaklama desteği sağlanır.",
+                    desc2: "Her dost için ayrı dinlenme alanı, düzenli su-mama takibi ve gün içi gözetim ile güvenli bir ortam sunulur.",
+                    features: [
+                        "Temiz, güvenli ve düzenli dinlenme alanları",
+                        "Alışık olunan mama ve öğün düzeninin korunması",
+                        "Gün boyu su, hijyen ve rutin takibi",
+                        "İzmit merkez şubesinde planlı rezervasyon desteği"
+                    ]
+                },
+                "beslenme-danismanligi": {
+                    isService: true,
+                    category: "Hizmetler",
+                    availability: "İzmit Merkez Şube",
+                    price: "Danışmanlık",
+                    title: "Beslenme Danışmanlığı",
+                    image: "img/beslenme-danismanligi.jpg.jpeg",
+                    summary: "Yaş, tür ve hassasiyetlere göre uygun mama seçimi ve porsiyon desteği.",
+                    desc1: "Yavru, yetişkin ve hassas bünyeli kedi-köpekler için doğru mama seçimi, öğün sıklığı ve kademeli geçiş adımlarında rehberlik sağlanır.",
+                    desc2: "İzmit merkez şubemizde dostunuzun ihtiyaçlarına uygun beslenme planı için bilgi alabilirsiniz.",
+                    features: [
+                        "Yaş, tür ve hassasiyetlere göre mama önerisi",
+                        "Günlük porsiyon ve öğün sıklığı bilgilendirmesi",
+                        "Yeni mamaya kademeli geçiş rehberi",
+                        "İzmit şubesinde birebir bilgilendirme desteği"
+                    ]
+                },
+                "pet-kuafor-bakim": {
+                    isService: true,
+                    category: "Hizmetler",
+                    availability: "Randevulu Hizmet",
+                    price: "Paket Seçenekli",
+                    title: "Pet Kuaför & Bakım",
+                    image: "img/pet-kuafor-bakim.jpg.jpeg",
+                    summary: "Tüy, banyo ve pati hijyeni uygulamalarıyla düzenli bakım desteği.",
+                    desc1: "Dostunuzun tüy yapısına ve konforuna uygun banyo, tarama, tüy düzenleme ve temel hijyen uygulamaları özenle gerçekleştirilir.",
+                    desc2: "Düzenli bakım aralıkları ve randevu planlaması için İzmit şubemizle iletişime geçebilirsiniz.",
+                    features: [
+                        "Tüy ve cilt yapısına uygun nazik banyo ve tarama",
+                        "Pati temizliği ve genel hijyen uygulamaları",
+                        "Stresi azaltmaya yönelik sakin bakım yaklaşımı",
+                        "Randevulu ve planlı seans düzeni"
+                    ]
+                },
+                "gunluk-bakim": {
+                    isService: true,
+                    category: "Hizmetler",
+                    availability: "İzmit Merkez Şube",
+                    price: "Günlük Plan",
+                    title: "Günlük Bakım",
+                    image: "img/gunluk-bakim.jpg.jpeg",
+                    summary: "Evcil dostlarınız için gün içinde özenli rutin ve bakım takibi.",
+                    desc1: "Günlük mama-su düzeni, temizlik ve temel bakım ihtiyaçlarının planlı şekilde takip edildiği destek hizmetidir.",
+                    desc2: "İzmit merkez şubemizde günlük program ve uygunluk durumu hakkında bilgi alabilirsiniz.",
+                    features: [
+                        "Günlük beslenme ve su düzeni takibi",
+                        "Temiz ve düzenli bakım alanı",
+                        "Dostunuzun alışkanlıklarına uyumlu rutin",
+                        "İzmit şubesinde esnek gün içi planlama"
+                    ]
+                },
+                "egzersiz-oyun-destegi": {
+                    isService: true,
+                    category: "Hizmetler",
+                    availability: "İzmit Merkez Şube",
+                    price: "Seans / Günlük",
+                    title: "Egzersiz & Oyun Desteği",
+                    image: "img/egzersiz-oyun-destegi.jpg.jpeg",
+                    summary: "Günlük hareket, oyun ve kontrollü sosyalleşme rutinleri.",
+                    desc1: "Evcil dostların fiziksel hareket ihtiyacını karşılamaya ve gün içinde keyifli vakit geçirmesine yönelik destek sunulur.",
+                    desc2: "Yaş ve enerji düzeyine uygun aktivite planlaması için İzmit merkez şubemizle görüşebilirsiniz.",
+                    features: [
+                        "Enerji ve yaş düzeyine uygun hareket desteği",
+                        "Güvenli ortamda oyun ve dikkat aktiviteleri",
+                        "Günlük rutin içinde dengeli tempo",
+                        "İzmit şubesinde planlı seans imkanı"
+                    ]
+                },
+                "saglik-koruyucu-bakim": {
+                    isService: true,
+                    category: "Hizmetler",
+                    availability: "İzmit Merkez Şube",
+                    price: "Bilgi & Takip",
+                    title: "Sağlık & Koruyucu Bakım",
+                    image: "img/saglik-koruyucu-bakim.jpg.jpeg",
+                    summary: "Mevsimsel kontrol, hijyen ve koruyucu bakım bilgilendirmesi.",
+                    desc1: "Mevsim geçişlerinde pati, tüy, kulak/göz hijyeni ve genel yaşam alanı düzeni konularında koruyucu bilgilendirme sağlanır.",
+                    desc2: "Gerektiğinde veteriner hekim kontrollerinin aksatılmaması için yönlendirme ve rutin takibi yapılır.",
+                    features: [
+                        "Mevsimsel hijyen ve koruyucu bakım bilgilendirmesi",
+                        "Düzenli bakım alışkanlıklarının takibi",
+                        "Temel hijyen ve yaşam alanı önerileri",
+                        "İzmit merkez şubesinden danışmanlık desteği"
+                    ]
+                }
+            };
+
+            const relatedByService = {
+                "konaklama-destegi": [
+                    { id: "akilli-mama-kabi", title: "Akıllı Mama Kabı" },
+                    { id: "gezdirme-tasmasi", title: "Gezdirme Tasması Seti" },
+                    { id: "kuzu-etli-mama", title: "Kuzu Etli Köpek Maması" },
+                    { id: "somonlu-kedi-mamasi", title: "Somonlu Kedi Maması" }
+                ],
+                "beslenme-danismanligi": [
+                    { id: "kuzu-etli-mama", title: "Kuzu Etli Köpek Maması" },
+                    { id: "somonlu-kedi-mamasi", title: "Somonlu Kedi Maması" },
+                    { id: "yavru-kuru-mama", title: "Yavru Dostu Kuru Mama" },
+                    { id: "odul-biskuvisi", title: "Doğal Ödül Bisküvisi" }
+                ],
+                "pet-kuafor-bakim": [
+                    { id: "vip-kuafor-bakimi", title: "Tüy Bakım Şampuanı" },
+                    { id: "saglik-danisma", title: "Pati & Bakım Kiti" },
+                    { id: "gezdirme-tasmasi", title: "Gezdirme Tasması Seti" },
+                    { id: "dogal-kedi-kumu", title: "Topaklanan Kedi Kumu" }
+                ],
+                "gunluk-bakim": [
+                    { id: "akilli-mama-kabi", title: "Akıllı Mama Kabı" },
+                    { id: "odul-biskuvisi", title: "Doğal Ödül Bisküvisi" },
+                    { id: "yavru-kuru-mama", title: "Yavru Dostu Kuru Mama" },
+                    { id: "gezdirme-tasmasi", title: "Gezdirme Tasması Seti" }
+                ],
+                "egzersiz-oyun-destegi": [
+                    { id: "gezdirme-tasmasi", title: "Gezdirme Tasması Seti" },
+                    { id: "odul-biskuvisi", title: "Doğal Ödül Bisküvisi" },
+                    { id: "saglik-danisma", title: "Pati & Bakım Kiti" },
+                    { id: "kuzu-etli-mama", title: "Kuzu Etli Köpek Maması" }
+                ],
+                "saglik-koruyucu-bakim": [
+                    { id: "saglik-danisma", title: "Pati & Bakım Kiti" },
+                    { id: "vip-kuafor-bakimi", title: "Tüy Bakım Şampuanı" },
+                    { id: "yavru-kuru-mama", title: "Yavru Dostu Kuru Mama" },
+                    { id: "akilli-mama-kabi", title: "Akıllı Mama Kabı" }
+                ]
+            };
+
+            const aliasMap = {
+                "kuzu-etli-kopek-mamasi": "kuzu-etli-mama",
+                "somonlu-kedi-mamasi": "somonlu-kedi-mamasi",
+                "topaklanan-kedi-kumu": "dogal-kedi-kumu",
+                "cam-fanus-su-seti": "cam-fanus-seti",
+                "pul-granul-balik-yemi": "balik-yemi",
+                "kus-kafesi-tunek-seti": "kus-kafesi-seti",
+                "akilli-mama-kabi": "akilli-mama-kabi",
+                "dogal-odul-biskuvisi": "odul-biskuvisi",
+                "tuy-bakim-sampuani": "vip-kuafor-bakimi",
+                "yavru-dostu-kuru-mama": "yavru-kuru-mama",
+                "gezdirme-tasmasi-seti": "gezdirme-tasmasi",
+                "pati-bakim-kiti": "saglik-danisma",
+                "egzersiz-oyun": "egzersiz-oyun-destegi",
+                "oyun-destegi": "egzersiz-oyun-destegi",
+                "saglik-bakim": "saglik-koruyucu-bakim",
+                "koruyucu-bakim": "saglik-koruyucu-bakim"
+            };
+
+            const params = new URLSearchParams(window.location.search);
+            const rawId = (params.get("id") || "").trim().toLowerCase();
+            const resolvedId = featuredData[rawId] ? rawId : (aliasMap[rawId] || "kuzu-etli-mama");
+            const item = featuredData[resolvedId] || featuredData["kuzu-etli-mama"];
+            const isService = Boolean(item.isService || relatedByService[resolvedId]);
+
+            document.title = "MinikDostum - " + item.title;
+            document.getElementById("detail-image").src = item.image;
+            document.getElementById("detail-image").alt = item.title;
+            document.getElementById("detail-category").innerHTML = '<i class="bi bi-bookmarks me-2 text-primary"></i>' + item.category;
+            document.getElementById("detail-availability").innerHTML = '<i class="bi bi-check-circle me-2 text-primary"></i>' + item.availability;
+            document.getElementById("detail-price").textContent = item.price;
+            document.getElementById("detail-title").textContent = item.title;
+            document.getElementById("detail-summary").textContent = item.summary;
+            document.getElementById("detail-desc-1").textContent = item.desc1;
+            document.getElementById("detail-desc-2").textContent = item.desc2;
+
+            const featuresEl = document.getElementById("detail-features");
+            if (featuresEl && Array.isArray(item.features)) {
+                featuresEl.innerHTML = item.features
+                    .map((f, idx) => `<li class="${idx === item.features.length - 1 ? "mb-0" : "mb-2"}"><i class="bi bi-check-circle-fill text-primary me-2"></i>${f}</li>`)
+                    .join("");
+            }
+
+            // Hizmet sayfalarında sepet aksiyonlarını kaldır, ürün sayfalarında göster
+            document.querySelectorAll(".urun-sepet-aksiyon").forEach((el) => {
+                el.classList.toggle("d-none", isService);
+            });
+            document.querySelectorAll(".hizmet-aksiyon").forEach((el) => {
+                el.classList.toggle("d-none", !isService);
+            });
+
+            const sidebarListEl = document.querySelector(".col-lg-4 .d-flex.flex-column");
+            const sidebarTitleEl = document.querySelector(".col-lg-4 h3");
+            if (sidebarListEl && relatedByService[resolvedId]) {
+                if (sidebarTitleEl) {
+                    sidebarTitleEl.textContent = "Bu Hizmetle İlgili Ürünler";
+                }
+                sidebarListEl.innerHTML = relatedByService[resolvedId]
+                    .map((rel) =>
+                        `<a class="h5 bg-light py-2 px-3 mb-2" href="detail.html?id=${rel.id}"><i class="bi bi-arrow-right me-2 text-primary"></i>${rel.title}</a>`
+                    )
+                    .join("");
+            }
+
+            const STORAGE_KEY = "md_sepet";
+            const ekleBtn = document.getElementById("sepeteEkleBtn");
+            const sayacEl = document.getElementById("detailSepetSayac");
+            const navSayacEl = document.getElementById("navbarSepetAdet");
+            const mesajEl = document.getElementById("detailSepetMesaj");
+
+            function sepetiAl() {
+                try {
+                    const veri = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+                    return Array.isArray(veri) ? veri : [];
+                } catch (e) {
+                    return [];
+                }
+            }
+
+            function sayacGuncelle() {
+                const toplam = sepetiAl().reduce((top, u) => top + (parseInt(u.adet, 10) || 0), 0);
+                if (sayacEl) sayacEl.textContent = toplam;
+                if (navSayacEl) navSayacEl.textContent = toplam;
+            }
+
+            if (ekleBtn && !isService) {
+                ekleBtn.addEventListener("click", function () {
+                    const ad = (document.getElementById("detail-title")?.textContent || item.title || "Seçili Ürün").trim();
+                    const fiyat = (document.getElementById("detail-price")?.textContent || item.price || "₺0").trim();
+                    const gorsel = (document.getElementById("detail-image")?.getAttribute("src") || item.image || "").trim();
+
+                    const sepet = sepetiAl();
+                    const mevcut = sepet.find((u) => u.ad === ad);
+                    if (mevcut) {
+                        mevcut.adet += 1;
+                    } else {
+                        sepet.push({ ad: ad, fiyat: fiyat, adet: 1, gorsel: gorsel });
+                    }
+
+                    localStorage.setItem(STORAGE_KEY, JSON.stringify(sepet));
+                    sayacGuncelle();
+                    if (mesajEl) {
+                        mesajEl.classList.remove("d-none");
+                    }
+                });
+            }
+
+            sayacGuncelle();
+        });
+    </script>
+</body>
+
+</html>
